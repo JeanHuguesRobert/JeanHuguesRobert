@@ -1,0 +1,27 @@
+id: "2021-02-11-001"
+date: "2021-02-11"
+channel: email
+principal: "Jean Hugues Noël Robert"
+acting_as: "Président de C.O.R.S.I.C.A."
+correspondent: "AUE et présidence de l'Université de Corse"
+subject: "Mariani Village — intervention universitaire après le concours TROPH'énergies"
+visibility: public
+disclosure: D3
+status: "historical interaction; administrative question unresolved; investigation suspended"
+checked_at: "2026-11-28"
+timeline:
+  - date: "2020-11-12"
+    event: "Notification AUE des résultats du concours (courriel cité dans la réponse du 14 novembre)."
+  - date: "2021-02-11"
+    event: "L'AUE indique avoir été contactée le jour même par l'Université, qui conteste le statut étudiant-entrepreneur Pépite mentionné dans le dossier."
+  - date: "2021-02-23"
+    event: "JHR demande à la présidence de préciser la filière d'inscription 2019–2020, à la demande de la secrétaire générale de l'AUE."
+  - date: "2022-02-13"
+    event: "Relance de JHR."
+  - date: "2022-02-14"
+    event: "Le secrétariat de la présidence indique que le message initial ne lui est jamais parvenu et affirme que la personne concernée n'a jamais été étudiante à l'Université de Corse. JHR conteste cette affirmation le même jour."
+evidence_boundary: "Les messages établissent les déclarations et l'intervention rapportée par l'AUE, non le statut administratif réel ni les motivations des acteurs. Le Principal précise le 28 novembre 2026 n'avoir jamais obtenu de la contributrice les justificatifs nécessaires. Aucun mensonge établi de l'une ou l'autre partie."
+source_provenance: "Correspondances Gmail originales du 11/02/2021, 23/02/2021 et 14/02/2022 consultées le 28/11/2026 ; synthèse publique limitée à l'objet institutionnel, sans données personnelles de tiers."
+readable: "../../readable/2021/2021-02-11-mariani-village-aue-universite.md"
+next_watch:
+  - "Enquête suspendue ; réexaminer seulement si une pièce nouvelle pertinente apparaît."

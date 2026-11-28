@@ -7,9 +7,9 @@ correspondent: "Collectivité de Corse — Musée de la Corse (service du patrim
 principal: "Jean Hugues Noël Robert"
 disclosure: "D3"
 visibility: "public"
-status: "participation confirmed — meeting scheduled"
+status: "meeting reported — follow-up in preparation"
 current_status:
-  label: "Rencontre prévue le 26 novembre 2026 à Corte ; participation du demandeur confirmée"
+  label: "Rencontre du 26 novembre évoquée dans la préparation du suivi ; proposition de dialogue non envoyée au 28 novembre"
   qualification: "Le Musée indique qu'aucune nouvelle personne ne peut être intégrée au comité."
 timeline:
   - event: "invitation_received"
@@ -25,11 +25,19 @@ event:
   date: "2026-11-26"
   time: "14:00-17:00"
   place: "Musée de la Corse, salle de convivialité, Corte"
-checked_at: "2026-11-16"
+checked_at: "2026-11-28"
 source_provenance: "Fil Gmail consulté le 16 novembre 2026 ; texte original non reproduit"
 evidence_boundary: "La confirmation porte sur la présence de JHR ; elle ne constitue pas une autorisation d'inviter une autre personne."
 readable: "../../readable/2026/2026-10-22-musee-corse-comite-usagers.md"
 register: "../../mail_trace.md"
 next_watch:
-  - "Préparer la participation du 26 novembre"
-  - "Documenter les résultats éventuels de la séance"
+  - "Préparer le courriel et le PDF exacts pour revue puis décision de transmission."
+  - "Après envoi attesté, documenter la réponse et ses suites effectives."
+followup:
+  date: "2026-11-28"
+  status: prepared_not_sent
+  packet: "https://github.com/JeanHuguesRobert/barons-Mariani/issues/163"
+  document: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/73db2a462b12fc35aaedce91cabf25bead9b04ae/musee-mariani/dossiers/2026-11-28-dialogue-elsa-olu.md"
+  acting_as: "Institut Mariani / C.O.R.S.I.C.A."
+  cc: "Institut Mariani"
+  evidence: "Rappel calendrier reçu le 25/11 ; rencontre évoquée dans le projet de courriel ; aucune transmission de la proposition retrouvée dans la recherche Gmail ciblée du 28/11. Aucun compte rendu de la séance consulté."
