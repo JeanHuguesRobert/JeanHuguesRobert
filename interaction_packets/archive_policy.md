@@ -82,6 +82,16 @@ Elle peut être :
 
 La règle générale est la publicité par défaut.
 
+### Qualification de l'interaction par la qualité des acteurs — décision du 28 novembre 2026
+
+Dans le régime de transparence radicale du Principal JHR, la publicité est le principe des activités institutionnelles ; la confidentialité est une exception qui doit être motivée par la nature de l'information ou une obligation applicable.
+
+Qualifier l'interaction d'après son objet et **la qualité en laquelle chacun des interlocuteurs agit** : à titre personnel, professionnel, associatif, institutionnel, politique ou sous un autre mandat. Le caractère nominatif d'un échange, le choix du courriel comme canal, l'emploi d'une adresse personnelle ou la préparation d'un message non encore envoyé ne suffisent pas à le qualifier de privé. Inversement, une adresse institutionnelle ne transforme pas un échange personnel en acte institutionnel.
+
+Lorsqu'une interaction comporte des aspects institutionnels et privés, distinguer les actes et leurs éléments documentaires : inscrire le travail institutionnel au registre public au niveau approprié (D2–D4), conserver les seuls éléments effectivement privés ou protégés au registre privé (D0–D1), et motiver les restrictions ou masquages. Ne pas confondre la qualification de l'interaction avec la publication intégrale de sa correspondance ni avec l'autorisation d'envoyer un message. Appliquer les droits des tiers et les obligations de confidentialité effectivement pertinents.
+
+**Cas de référence :** [dialogue muséologique avec Elsa Olu](https://github.com/JeanHuguesRobert/barons-Mariani/issues/163). L'interlocutrice agit dans un cadre professionnel et institutionnel ; le projet muséal et les travaux scientifiques concernés sont publics. Le paquet de préparation relève donc du Corpus public. La mise en copie visible de l'Institut Mariani matérialise le cadre institutionnel du côté de JHR et contribue à sa continuité documentaire ; elle n'est pas, à elle seule, le critère de qualification.
+
 Cependant, l’agent personnel doit signaler les cas où une publication intégrale semble risquée ou inappropriée.
 
 Dans ces cas, il doit :
