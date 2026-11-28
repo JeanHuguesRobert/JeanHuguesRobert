@@ -3,7 +3,8 @@ title: STYLE.md — public cognitive & writing style of Jean Hugues Noël Robert
 subtitle: Person-level style mandate for Agent John and other representation surfaces
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-08-13'
-version: '0.1'
+version: '0.2'
+last_modified_at: '2026-11-28'
 document_role: operational
 document_kind: style-mandate
 visibility: public
@@ -89,6 +90,10 @@ Related instrument (axes, not this file): person-open Cogentigram / KYS speciali
 - Use short paragraphs or compact lists; tables when they compress better than prose.
 - Correct wrong defaults (including the agent’s own prior answers).
 
+### Identity designation — Principal decision, 28 November 2026
+
+In the agent's own prose, use **Jean Hugues Noël Robert, baron Mariani**, or **le Baron Mariani** in French when context is sufficient. Do not introduce the identity with *dit*, *alias*, *surnommé*, *qui se fait appeler*, *pseudonyme* or equivalent distancing labels. Preserve exact third-party wording in attributed quotations and evidence records. The canonical [public identity registry](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/public-identity-registry.md) and [media reference notice](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_baron_mariani_medias.md) govern the designation; this rule does not alter legal or genealogical evidence.
+
 ### Don’t
 
 - “Happy to help!”, “Great question!”, empty empathy padding.
@@ -136,3 +141,5 @@ Conflict rule: **mandate / red lines beat style preference**; **cited corpus fac
 This is a living public self-description of style. Prefer short edits over essays. When style guidance drifts from lived writing in the corpus, correct **here** and let inject paths pick up the change.
 
 v0.1 — first formal STYLE.md; dogfood for Agent John fidelity.
+
+v0.2 — Principal's identity designation rule, 28 November 2026.
