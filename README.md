@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-11-13'
+last_modified_at: '2026-11-29'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -37,6 +37,8 @@ status: working-paper
 *jhr@baronsmariani.org*
 
 ---
+
+**Presse / Press:** [Dossier de presse permanent (FR)](PRESS.md).
 
 ## Who I am
 
@@ -89,7 +91,7 @@ This is why I favor:
 
 ### Sun & Inferences
 
-I am a candidate for the French Senate in Haute-Corse in September 2026.
+In September 2026, I submitted a candidacy for the French Senate in Haute-Corse. Its registration was refused following the Administrative Court of Bastia's judgment of 14 September 2026. See the [historical press dossier](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/senatoriales-2026/dossier_presse_2026-09.md).
 
 I do not know whether this candidacy can win, and I do not confuse possibility
 with probability. I am running because some possibilities deserve to be
@@ -402,7 +404,7 @@ Five-layer architecture for democratic AI governance. Introduces the Compute eXe
 
 ## What I am doing now
 
-I am a candidate for the French Senate, Haute-Corse, September 2026.
+My September 2026 Senate candidacy is documented in the historical dossier. My current presidential candidacy preparations and the Marche du Soleil are described in the [press dossier](PRESS.md).
 
 I do not consider victory certain or even probable. The candidacy is a
 Possibilist experiment: a way to explore publicly whether an ambitious proposal
