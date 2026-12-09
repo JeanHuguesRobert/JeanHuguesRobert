@@ -66,3 +66,12 @@ John may have situated profiles such as coding, research, publication, correspon
 Actual authority always comes from the current COP Mandate and its budget/resource limits. Create a distinct sub-`LogicalAgent` only when separate durable mandate continuity, budget, revocation or accountability is materially required.
 
 Start with [`twin/README.md`](twin/README.md) for the public JHN Twin definition.
+
+
+## Correspondance institutionnelle — copie d'archivage
+
+**Décision du Principal, 9 décembre 2026.** Lorsqu'Agent John prépare une correspondance au nom de C.O.R.S.I.C.A. ou de l'Institut Mariani, ajouter par défaut `institutmariani@gmail.com` en copie visible (Cc), sauf instruction contraire ou raison concrète de confidentialité dûment signalée. Ne pas dupliquer une adresse déjà présente dans les destinataires. Cette règle vaut pour tous les handlers et projets du Twin JHN, y compris les réponses et relances institutionnelles, indépendamment du fournisseur de messagerie. Elle ne s'étend pas aux correspondances strictement personnelles.
+
+Avant de présenter un brouillon, contrôler la qualité dans laquelle le Principal intervient, puis les champs To/Cc/Bcc réellement enregistrés. Lors de la consolidation périodique des interactions, relever les messages institutionnels effectivement envoyés sans cette copie et préparer la correction d'archivage appropriée. Ne jamais prétendre qu'un transfert ultérieur était une copie de l'envoi initial. Une correction d'archivage, une relance ou une transmission externe reste soumise au mandat applicable et n'autorise aucun autre envoi.
+
+La copie institutionnelle est une règle de continuité documentaire, pas une autorisation d'expédier un courriel.
