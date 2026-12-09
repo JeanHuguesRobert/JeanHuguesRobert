@@ -11,10 +11,10 @@ mandate: "personal — project of general patrimonial interest"
 disclosure: "D3"
 visibility: "public"
 source_register: "public"
-status: "sent — response not yet verified"
+status: "partial reply — clarification draft ready"
 current_status:
-  label: "Demande écrite des règles ORELI envoyée à l'AUE"
-  evidence_boundary: "L'envoi est vérifié dans Gmail (SENT). Ni réception effective par l'AUE, ni examen, ni réponse au fond établis."
+  label: "Réponse AUE reçue le 23 novembre ; complément préparé"
+  evidence_boundary: "L’AUE indique que les travaux isolés ne sont pas financés et oriente vers le Guichet unique ; textes et éligibilité du projet précis non établis."
 public_summary: >-
   Le 22 novembre 2026, demande à l'AUE des conditions d'éligibilité,
   justificatifs immobiliers et techniques, règlements, annexes,
@@ -36,7 +36,10 @@ timeline:
     channel: "email"
     recipient: "aue@isula.corsica"
     source: "Gmail SENT, message 1a203116057f71d0"
-checked_at: "2026-11-22"
+  - event: "human_response"
+    at: "2026-11-23T10:46:05+01:00"
+    summary: "ORELI vise la rénovation globale ; orientation vers le Guichet unique. L’agente propose de la recontacter si le Guichet ne répond pas sous 48 h."
+checked_at: "2026-12-10"
 source_message: "Gmail SENT — 1a203116057f71d0"
 source_thread: "1a2030eaa85caeab"
 source_url: "https://mail.google.com/mail/u/?authuser=jeanhuguesrobert%40gmail.com#all/1a203116057f71d0"
@@ -47,3 +50,13 @@ next_watch:
 related:
   - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/musee/manuscript/n1/01-minesteggio-et-patrimoine.md"
   - "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/interaction_packets/packets/2026/2026-11-22-minesteggio-drac-public.yaml"
+continuation:
+  objective: "Obtenir règles écrites et appréciation du périmètre de rénovation."
+  next_actor: "principal"
+  status: "draft_ready"
+  escalation_level: "E1"
+  next_review_at: "2026-12-10"
+  legal_deadline: null
+  next_action: "Examiner le brouillon du 9 décembre ; séparer conseil technique et demande CRPA de documents. Vérifier le délai d’un mois à compter de la réception de cette dernière."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
