@@ -20,8 +20,8 @@ timeline:
   - event: "secretariat_acknowledgement"
     at: "2026-10-22T09:48:55+02:00"
     detail: "Le secrétariat général confirme la réception du courriel et indique qu'aucun double postal n'est utile."
-checked_at: "2026-11-16"
-observation_scope: "Recherche Gmail ciblée le 16 novembre 2026 : aucun avis ultérieur du domaine cada.fr retrouvé depuis l’accusé du 22 octobre ; autres canaux non exclus."
+checked_at: "2026-12-10"
+observation_scope: "Recherche Gmail ciblée le 10 décembre 2026 : aucun avis ultérieur du domaine cada.fr retrouvé depuis l’accusé du 22 octobre ; autres canaux non exclus."
 evidence_boundary: "L'accusé de réception ne vaut ni avis rendu, ni preuve d'enregistrement formel du dossier."
 linked_interactions:
   - "2026-09-16-003"
@@ -31,3 +31,19 @@ readable: "../../readable/2026/2026-10-22-cada-avis-courriel-video.md"
 register: "../../mail_trace.md"
 next_watch:
   - "Avis, référence de dossier ou demande de pièces complémentaires de la CADA."
+continuation:
+  objective: "Obtenir référence et date d’enregistrement de la saisine et état d’instruction."
+  next_actor: "principal"
+  status: "draft_ready"
+  escalation_level: "E1"
+  next_review_at: "2026-12-10"
+  legal_deadline: null
+  legal_clock:
+    basis: "CRPA R343-5"
+    source: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031370515/"
+    trigger: "Date d’enregistrement CADA à établir"
+    duration: "2 mois avant refus implicite de l’administration"
+    conditional_milestone: "2026-12-22 si enregistrement le 22 octobre"
+  next_action: "Valider la demande d’état d’instruction ; calculer ensuite les délais applicables sans présumer qu’une relance les suspend."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
