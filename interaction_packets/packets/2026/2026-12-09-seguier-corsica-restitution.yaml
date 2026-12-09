@@ -30,7 +30,7 @@ timeline:
     at: "2026-12-09T23:36:58+01:00"
     channel: "email"
     source: "Gmail SENT — original conservé dans le dossier privé"
-checked_at: "2026-12-09"
+checked_at: "2026-12-10"
 next_watch:
   - "Confirmation de transmission à l'adjudicataire ou son avocat"
   - "Réponses documentées sur la restitution et les obligations résiduelles"
@@ -38,3 +38,13 @@ next_watch:
 related:
   - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2025-2026.md"
   - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/realite_operationnelle_et_reflexivite.md"
+continuation:
+  objective: "Documenter les conditions de restitution et rendre compte aux membres."
+  next_actor: "correspondent"
+  status: "awaiting_response"
+  escalation_level: "E1"
+  next_review_at: "2026-12-18"
+  legal_deadline: null
+  next_action: "Contrôler les réponses des trois interlocuteurs puis préparer une relance ciblée si nécessaire."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
