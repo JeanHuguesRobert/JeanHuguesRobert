@@ -1,0 +1,62 @@
+id: "2026-12-09-002"
+date: "2026-12-09"
+time: "23:57:51"
+timezone: "Europe/Paris"
+channel: "email"
+direction: "outbound"
+subject: "C.O.R.S.I.C.A. – Reprise de la demande d’attribution d’un numéro RNA (mai 2024)"
+correspondent: "Sous-préfecture de Corte ; greffe des associations de Haute-Corse"
+principal: "Jean Hugues Noël Robert"
+mandate: "Président de C.O.R.S.I.C.A. — identification administrative et continuité institutionnelle"
+disclosure: "D3"
+visibility: "public"
+source_register: "public"
+status: "sent — automatic acknowledgement received — substantive response awaited"
+current_status:
+  label: "Demande RNA reprise ; accusé automatique du greffe de Bastia reçu"
+  evidence_boundary: "Gmail SENT et accusé automatique vérifiés. Réception par le greffe de Bastia attestée par son accusé ; instruction par Corte, attribution et réponse au fond non établies."
+public_summary: >-
+  C.O.R.S.I.C.A., déclarée en décembre 1995 et identifiée par le SIREN
+  840998520, reprend sa demande RNA engagée le 12 mai 2024.
+  Le greffe de Bastia avait indiqué le 14 mai 2024 ne pas retrouver
+  l'association au RNA et transmis la demande à Corte le 15 mai.
+  Les 30 mai et 14 août 2024, les services de Corte avaient demandé un PV
+  d'assemblée générale et un Cerfa. La demande du 9 décembre 2026 distingue
+  attribution de l'identifiant de l'association existante et déclaration de
+  modifications effectivement décidées. Elle sollicite la communication du
+  numéro existant ou son attribution, la liste des pièces nécessaires et,
+  si les exigences antérieures sont maintenues, leur fondement.
+timeline:
+  - event: "initial_request"
+    at: "2024-05-12T17:30:49+02:00"
+    source: "Gmail — original conservé dans la messagerie"
+  - event: "human_response"
+    at: "2024-05-14T10:17:20+02:00"
+    summary: "Association non retrouvée au RNA sous ce nom ; orientation vers Corte."
+  - event: "administrative_transfer"
+    at: "2024-05-15T09:32:59+02:00"
+    summary: "Transmission au greffe de Corte confirmée."
+  - event: "request_for_documents"
+    at: "2024-05-30T09:56:07+02:00"
+    summary: "PV d'AG et Cerfa modificatif demandés."
+  - event: "request_for_documents"
+    at: "2024-08-14T09:09:52+02:00"
+    summary: "Nouvelle demande de PV et Cerfa."
+  - event: "sent"
+    at: "2026-12-09T23:57:51+01:00"
+    recipient: "sp-corte@haute-corse.gouv.fr"
+    cc: ["pref-associations@haute-corse.gouv.fr", "institutmariani@gmail.com"]
+    source: "Gmail SENT — message 1a25d070da074aea"
+  - event: "automatic_acknowledgement"
+    at: "2026-12-09T23:58:13+01:00"
+    source: "Gmail — message 1a25d076a3053a09"
+    summary: "Le greffe de Bastia atteste la réception du courriel et demande de ne pas relancer avant 11 jours."
+checked_at: "2026-12-09"
+next_watch:
+  - "Réponse humaine du greffe de Corte ou de Bastia"
+  - "Communication ou attribution du RNA ; pièces requises et fondement éventuel"
+  - "Respecter le délai de 11 jours annoncé avant toute relance"
+related:
+  - "https://associations.gouv.fr/faq/thematiques/le-compte-asso/integrer-une-association-dans-son-compte/le-ndeg-rna-ou-le-trouver"
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2026-readiness.md"
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2025-2026.md"
