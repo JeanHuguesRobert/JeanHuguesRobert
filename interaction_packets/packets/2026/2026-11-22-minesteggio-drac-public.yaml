@@ -11,10 +11,10 @@ mandate: "personal"
 disclosure: "D3"
 visibility: "public"
 source_register: "public"
-status: "sent — no reply verified at record creation"
+status: "reply received — notification acknowledgement due"
 current_status:
-  label: "Arrêté publié, prise de contact de suivi envoyée"
-  evidence_boundary: "L'envoi est vérifié dans Gmail ; la réception, la lecture et une réponse à ce courriel ne sont pas établies."
+  label: "DRAC : suivi de la notification ; accusé signé demandé"
+  evidence_boundary: "Réponses DRAC vérifiées les 23 novembre et 3 décembre ; retour de l’accusé signé non vérifié."
 legal_status:
   instrument: "Arrêté d'inscription au titre des monuments historiques R20-2026-09-21-00003"
   signed_at: "2026-09-21"
@@ -33,7 +33,13 @@ timeline:
     channel: "email"
     recipient: "DRAC Corse — CRMH"
     source: "Gmail SENT, contrôle du 22 novembre 2026"
-checked_at: "2026-11-22"
+  - event: "human_response"
+    at: "2026-11-23T09:16:00+01:00"
+    summary: "La DRAC demande de signaler si la notification postale et son accusé ne sont pas parvenus."
+  - event: "notification_followup"
+    at: "2026-12-03T11:49:04+01:00"
+    summary: "La DRAC renvoie les documents et demande le retour de l’accusé signé."
+checked_at: "2026-12-10"
 source_message: "Gmail, identifiant exact conservé exclusivement dans le registre privé"
 redaction:
   source_is_mixed: true
@@ -42,3 +48,13 @@ redaction:
 next_watch:
   - "Réponse de la DRAC sur le suivi de Minesteggio, si elle comporte un élément nouveau"
   - "Ne pas publier les éléments privés de la correspondance mixte"
+continuation:
+  objective: "Régulariser l’accusé de réception de notification."
+  next_actor: "principal"
+  status: "action_due"
+  escalation_level: null
+  next_review_at: "2026-12-10"
+  legal_deadline: null
+  next_action: "Examiner les pièces du 3 décembre et retourner l’accusé signé si approprié ; signature par le principal."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
