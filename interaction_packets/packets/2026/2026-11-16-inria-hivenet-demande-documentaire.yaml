@@ -36,7 +36,7 @@ timeline:
     recipient: "prada@inria.fr"
     attachments: false
     source: "Gmail : message trouvé dans Envoyés, label SENT, contrôlé le 16/11/2026"
-checked_at: "2026-11-16"
+checked_at: "2026-12-10"
 observation_scope: "Gmail : vérification de l'envoi et recherche de messages provenant de prada@inria.fr depuis le 15/11/2026"
 reply_detected: false
 reply_status_note: "Aucune réponse provenant de prada@inria.fr trouvée dans la recherche ciblée lors du contrôle ; autres expéditeurs et canaux non exclus."
@@ -62,3 +62,18 @@ methodological_note:
     à un silence institutionnel établi. Ne pas assimiler l'existence d'une
     coopération scientifique à une irrégularité dans sa valorisation.
   raw_message_publication: "non ; conservation dans Gmail"
+continuation:
+  objective: "Obtenir les documents administratifs demandés."
+  next_actor: "correspondent"
+  status: "awaiting_response"
+  escalation_level: "E4"
+  next_review_at: "2026-12-17"
+  legal_deadline: null
+  legal_clock:
+    basis: "CRPA R311-12, R311-13 et R343-1"
+    source: "https://www.cada.fr/particulier/quand-et-comment-saisir-la-cada"
+    trigger: "Réception de la demande, à vérifier ; éventuel refus exprès"
+    conditional_milestone: "Refus tacite le 16 décembre si réception le 16 novembre ; délai de saisine CADA de deux mois à compter du refus."
+  next_action: "Contrôler tous les canaux pertinents, établir réception et éventuel refus, puis préparer une saisine CADA si les conditions sont réunies."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
