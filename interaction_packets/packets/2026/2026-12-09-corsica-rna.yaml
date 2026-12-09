@@ -51,7 +51,7 @@ timeline:
     at: "2026-12-09T23:58:13+01:00"
     source: "Gmail — message 1a25d076a3053a09"
     summary: "Le greffe de Bastia atteste la réception du courriel et demande de ne pas relancer avant 11 jours."
-checked_at: "2026-12-09"
+checked_at: "2026-12-10"
 next_watch:
   - "Réponse humaine du greffe de Corte ou de Bastia"
   - "Communication ou attribution du RNA ; pièces requises et fondement éventuel"
@@ -60,3 +60,14 @@ related:
   - "https://associations.gouv.fr/faq/thematiques/le-compte-asso/integrer-une-association-dans-son-compte/le-ndeg-rna-ou-le-trouver"
   - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2026-readiness.md"
   - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2025-2026.md"
+continuation:
+  objective: "Obtenir le RNA de C.O.R.S.I.C.A."
+  next_actor: "correspondent"
+  status: "awaiting_response"
+  escalation_level: "E1"
+  next_review_at: "2026-12-21"
+  earliest_followup_at: "2026-12-20T23:58:13+01:00"
+  legal_deadline: null
+  next_action: "Contrôler la réponse puis préparer une relance au greffe si nécessaire."
+  last_checked_at: "2026-12-10"
+  send_requires_approval: true
