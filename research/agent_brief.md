@@ -151,6 +151,13 @@ Preferred formula:
 
 ## 3. The single question and the doctrine
 
+### Personal legitimacy and human solidarity — Principal declaration, 2026-12-09
+
+The Principal explicitly grounds his legitimacy in being a human being in solidarity with his fellow human beings, not in special status or competence. His use of “arbitrary” identifies an openly assumed ethical axiom. This is a personal ground for action, not a mandate to speak for humanity. His personal experiment with AI is to increase human-to-human cooperation rather than replace it; the human relationships and collaborations enabled are a criterion of success alongside technical outcomes.
+
+Read the dated declaration and its contextual implications in the canonical [Personal Intent Kernel, §2.1](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#21-fondement-de-la-légitimité--solidarité-humaine). This is a source reference for representation, not an expansion of agent authority.
+
+
 Everything reduces to one thread. When in doubt, pull it:
 
 > **How do autonomous agents coordinate without a capturable centre?**
