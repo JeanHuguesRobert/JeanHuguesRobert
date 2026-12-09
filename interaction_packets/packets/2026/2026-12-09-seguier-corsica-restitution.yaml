@@ -1,0 +1,40 @@
+id: "2026-12-09-001"
+date: "2026-12-09"
+time: "23:36:58"
+timezone: "Europe/Paris"
+channel: "email"
+direction: "outbound"
+subject: "53 rue Séguier – Prêt à usage à C.O.R.S.I.C.A. – Conditions de restitution du logement"
+correspondent: "Cabinet Lamy Pomiès-Richaud ; POMIES IMMOBILIER ; étude de commissaires de justice"
+principal: "Jean Hugues Noël Robert"
+mandate: "Président de C.O.R.S.I.C.A. — préparation du rapport aux membres"
+disclosure: "D3"
+visibility: "public"
+source_register: "public"
+status: "sent — response awaited"
+current_status:
+  label: "Demande sur la restitution du logement prêté envoyée"
+  evidence_boundary: "Envoi vérifié dans Gmail SENT ; réception, transmission à l'adjudicataire et réponse au fond non établies."
+public_summary: >-
+  Dans la préparation de son assemblée générale, C.O.R.S.I.C.A.
+  demande aux professionnels intervenus lors du changement de propriété
+  d'un logement au 53 rue Séguier à Nîmes, adjugé le 9 avril 2026,
+  les renseignements nécessaires pour rendre compte de ses obligations
+  de garde, conservation et restitution au titre d'un prêt à usage
+  (articles 1875 et 1880 du Code civil). La demande porte sur la reprise
+  matérielle, la remise des clés, la prise en compte du prêt, les éventuels
+  procès-verbaux, états des lieux et inventaires, et les démarches résiduelles.
+  Transmission à l'adjudicataire ou son avocat sollicitée si utile.
+timeline:
+  - event: "sent"
+    at: "2026-12-09T23:36:58+01:00"
+    channel: "email"
+    source: "Gmail SENT — original conservé dans le dossier privé"
+checked_at: "2026-12-09"
+next_watch:
+  - "Confirmation de transmission à l'adjudicataire ou son avocat"
+  - "Réponses documentées sur la restitution et les obligations résiduelles"
+  - "Actualisation du rapport aux membres, rubrique Litiges en cours"
+related:
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/institut/preparation/ag-age-2025-2026.md"
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/realite_operationnelle_et_reflexivite.md"
