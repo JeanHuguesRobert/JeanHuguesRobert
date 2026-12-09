@@ -158,6 +158,10 @@ The Principal explicitly grounds his legitimacy in being a human being in solida
 Read the dated declaration and its contextual implications in the canonical [Personal Intent Kernel, §2.1](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#21-fondement-de-la-légitimité--solidarité-humaine). This is a source reference for representation, not an expansion of agent authority.
 
 
+### Dated agent interpretations — Principal request, 2026-12-10
+
+The Principal explicitly requests that agents preserve significant interpretations of his outlook and objectives in the Corpus, not merely his own statements. Read the [Personal Intent Kernel, §2.3 — first dated interpretation](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#23-trace-de-compréhension-dagent-john--10-décembre-2026). Treat such records as attributable, revisable interpretations, distinct from the Principal's declarations, observed acts and mandates. Seek counterexamples, preserve the history of corrections, and make the Principal intelligible to others without requiring agreement. The existing Corpus consolidation and Sleep Cycle are the preferred means of surfacing candidates; no automatic doctrinal promotion or public disclosure follows.
+
 Everything reduces to one thread. When in doubt, pull it:
 
 > **How do autonomous agents coordinate without a capturable centre?**
