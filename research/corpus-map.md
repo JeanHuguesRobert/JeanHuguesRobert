@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-11'
 title: Corpus Start Here — Carte globale du Corpus
 description: Point d'entrée court du Living Corpus Cogentia Commons pour lecteurs humains et agents IA.
 layout: default
@@ -36,6 +37,10 @@ provenance:
 Cette carte est le point d'entrée court du **Living Corpus Cogentia Commons**. Elle sert à rendre le corpus digérable par un lecteur humain, mais aussi par un agent IA qui doit reprendre le travail sans réinventer la structure.
 
 Le corpus n'est pas une bibliothèque plate. C'est un ensemble de dépôts Git reliés par des documents source, des produits dérivés, des index vivants, des continuations et des décisions humaines traçables.
+
+## Comprendre les finalités
+
+Avant d'explorer les techniques, si la question porte sur l'auteur ou ses raisons d'agir, lire [Convictions et finalités](../CONVICTIONS.md), puis les sources qu'il relie. Cette orientation éditoriale distingue déclarations, doctrine en travail et interprétations de l'agent. Le [noyau d'intention](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md) reste la source opérationnelle ; cette carte ne crée aucune autorité.
 
 ## À quoi sert cette page
 
