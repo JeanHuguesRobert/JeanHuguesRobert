@@ -3,14 +3,19 @@ title: "Convictions et finalités — comprendre la démarche"
 description: "Orientation publique sourcée vers les convictions déclarées, les finalités des projets et les interprétations de l'Agent John."
 author: unknown
 creator: "Agent John — ChatGPT, synthèse éditoriale"
+generated_by: "ChatGPT — Agent John"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: '2026-12-11'
 last_modified_at: '2026-12-11'
-version: '0.1'
+version: '0.2'
 language: fr
 license: CC BY-SA 4.0
 status: working-paper
-document_role: derived
+document_role: adapted
+derivation_mode: directed
+target_audience: [public, human collaborators, AI agents]
+target_scene: public
+document_function: orientation
 document_kind: orientation
 visibility: public
 lifecycle_state: working
