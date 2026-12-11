@@ -392,6 +392,7 @@
         "public_index": "research/index.md",
         "site_home": null,
         "canonical_reading_path": [
+          "CONVICTIONS.md",
           "research/corpus-map.md",
           "README.md",
           "CONTEXT.md",
