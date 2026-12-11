@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-11-29'
+last_modified_at: '2026-12-11'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -39,6 +39,8 @@ status: working-paper
 ---
 
 **Presse / Press:** [Dossier de presse permanent (FR)](PRESS.md).
+
+**Convictions and purposes / Convictions et finalités:** [Why this work exists — source-linked orientation](CONVICTIONS.md). A starting point for readers and AI agents, distinguishing personal declarations from Agent John's interpretations.
 
 ## Who I am
 
