@@ -6,8 +6,8 @@ creator: "Agent John — ChatGPT, synthèse éditoriale"
 generated_by: "ChatGPT — Agent John"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: '2026-12-11'
-last_modified_at: '2026-12-11'
-version: '0.2'
+last_modified_at: '2026-12-12'
+version: '0.3'
 language: fr
 license: CC BY-SA 4.0
 status: working-paper
@@ -30,6 +30,7 @@ provenance:
   origin_ref: unknown
   origin_date: '2026-12-10'
   derived_from:
+    - https://github.com/JeanHuguesRobert/barons-Mariani/blob/98af7bc16308e2de57e267f94f4ab03fa2db505e/identity/INTENT_KERNEL.md#L81-L104
     - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md
     - https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/POSSIBILISM.md
     - https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/README.md
@@ -47,7 +48,7 @@ La déclaration du Principal du 9 décembre 2026 donne le point de départ :
 
 > Ma légitimité procède exclusivement d’un critère « arbitraire » : j’agis en tant qu’être humain, solidaire avec mes semblables.
 
-[Source : noyau d'intention, §2.1–2.3](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md). Cette légitimité personnelle ne vaut pas mandat pour agir au nom de l'humanité.
+[Source : noyau d'intention, §2.1–2.3](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md). [Passage versionné des déclarations des 9 et 10 décembre, vérifié le 12 décembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/98af7bc16308e2de57e267f94f4ab03fa2db505e/identity/INTENT_KERNEL.md#L81-L104). Cette légitimité personnelle ne vaut pas mandat pour agir au nom de l'humanité.
 
 La décision du 10 décembre précise la finalité extérieure : se comprendre pour se rencontrer et coopérer, sans obligation d'adhésion ni revendication d'originalité comme finalité. Les Livres Vivants constituent un moyen privilégié de cette découverte mutuelle. [Source : Livre Vivant, §1 ter](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md#1-ter-finalité-extérieure-lecture-et-exploration).
 
