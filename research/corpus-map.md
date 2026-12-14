@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-11'
+last_modified_at: '2026-12-14'
 title: Corpus Start Here — Carte globale du Corpus
 description: Point d'entrée court du Living Corpus Cogentia Commons pour lecteurs humains et agents IA.
 layout: default
@@ -36,7 +36,15 @@ provenance:
 
 Cette carte est le point d'entrée court du **Living Corpus Cogentia Commons**. Elle sert à rendre le corpus digérable par un lecteur humain, mais aussi par un agent IA qui doit reprendre le travail sans réinventer la structure.
 
-Le corpus n'est pas une bibliothèque plate. C'est un ensemble de dépôts Git reliés par des documents source, des produits dérivés, des index vivants, des continuations et des décisions humaines traçables.
+## Qu'appelons-nous « Notre Corpus » ?
+
+**Notre Corpus** est l'ensemble vivant, structuré, distribué, traçable et gouverné des connaissances, expériences, méthodes, intentions, décisions, créations et capacités formalisées que nous constituons, entretenons et transmettons par la coopération entre humains et agents artificiels. Indépendant de ses supports techniques, il constitue une mémoire commune, un instrument de cognition collective et un moyen d'accroître durablement notre capacité d'agir.
+
+Dans nos échanges, « le Corpus » désigne cette instance particulière du Corpus vivant. Les dépôts Git en constituent aujourd'hui un support majeur, mais le Corpus comprend aussi des travaux en cours, des issues et leurs commentaires pertinents, des paquets cognitifs, des preuves, des données structurées et des références gouvernées vers des ressources conservées ailleurs. Cogentia fournit l'infrastructure cognitive ; les Livres Vivants en sont des projections éditoriales et interactives situées.
+
+Cette carte est une porte d'entrée publique, non un inventaire exhaustif. L'appartenance au Corpus ne signifie ni vérité canonique, ni adoption doctrinale, ni publicité, ni droit d'accès.
+
+Sources : [définition canonique adoptée le 12 décembre 2026](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_commons_living_corpus.md#our-corpus-notre-corpus--principal-decision-2026-12-12) ; [Constitution commune des agents, invariant 9](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.shared.md#9-living-corpus-source-before-projection) ; [registre conceptuel](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/concepts.md#our-corpus).
 
 ## Comprendre les finalités
 
@@ -59,7 +67,7 @@ Pour voir **ce qui est publié maintenant** (issues ouvertes, continuations, ind
 - [Documentation / API](https://cogentia.fractavolta.com/docs)  
 - Exemple : [current-issues-list](https://cogentia.fractavolta.com/views/current-issues-list.md)
 
-Les dépôts Git restent la source doctrinale et le code ; le Views Store est la **surface d'export** opérationnelle.
+Les documents doctrinaux et le code restent versionnés dans les dépôts Git ; le Views Store est la **surface d'export** opérationnelle des vues publiées, non le Corpus lui-même.
 
 ## Lecture en trente minutes
 
