@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-12-11'
+last_modified_at: '2026-12-14'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -25,6 +25,7 @@ license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: en
 status: working-paper
+canonical_url: "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/README.md"
 ---
 
 
@@ -53,6 +54,8 @@ A sentence from my godmother gives the patrimonial rule behind the work:
 > Quand on a beaucoup reçu, on doit beaucoup rendre.
 
 The Mariani name, Minesteggio, family memory and available time are not claims to status. They are obligations of transmission.
+
+My personal declaration [Ma part d'Histoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#ma-part-dhistoire) (14 December 2026, in French) connects this inheritance with my responsibility to participate in shaping our shared future, without claiming a privilege over others.
 
 I am not an academic. I hold no institutional affiliation and consider this an advantage. My method is what I call **Possibilism**: the joyful exploration of what is potentially possible, valuing the discovery itself regardless of outcome. I follow the counsel of Georges Brassens, who said of dying for ideas: *"Yes — but slowly."*
 

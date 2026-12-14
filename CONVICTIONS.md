@@ -6,7 +6,7 @@ creator: "Agent John — ChatGPT, synthèse éditoriale"
 generated_by: "ChatGPT — Agent John"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: '2026-12-11'
-last_modified_at: '2026-12-12'
+last_modified_at: '2026-12-14'
 version: '0.3'
 language: fr
 license: CC BY-SA 4.0
@@ -49,6 +49,18 @@ La déclaration du Principal du 9 décembre 2026 donne le point de départ :
 > Ma légitimité procède exclusivement d’un critère « arbitraire » : j’agis en tant qu’être humain, solidaire avec mes semblables.
 
 [Source : noyau d'intention, §2.1–2.3](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md). [Passage versionné des déclarations des 9 et 10 décembre, vérifié le 12 décembre 2026](https://github.com/JeanHuguesRobert/barons-Mariani/blob/98af7bc16308e2de57e267f94f4ab03fa2db505e/identity/INTENT_KERNEL.md#L81-L104). Cette légitimité personnelle ne vaut pas mandat pour agir au nom de l'humanité.
+
+Le 14 décembre 2026, le Principal adopte la déclaration personnelle **Ma part d'Histoire** :
+
+> Je n'ai pas choisi le monde dont j'ai hérité. Mais je participe au monde qui advient.
+>
+> Cette participation fonde ma part de responsabilité, comme elle fonde celle de chacun.
+>
+> Je revendique la liberté d'assumer cette responsabilité avec toute l'ambition dont je suis capable, sans réclamer aucun privilège sur mes semblables.
+>
+> Je ne prétends pas posséder l'avenir. Je prétends participer à sa construction.
+
+[Source canonique : Ma part d'Histoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#ma-part-dhistoire).
 
 La décision du 10 décembre précise la finalité extérieure : se comprendre pour se rencontrer et coopérer, sans obligation d'adhésion ni revendication d'originalité comme finalité. Les Livres Vivants constituent un moyen privilégié de cette découverte mutuelle. [Source : Livre Vivant, §1 ter](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md#1-ter-finalité-extérieure-lecture-et-exploration).
 
