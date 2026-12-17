@@ -31,6 +31,10 @@ canonical_url: "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/R
 
 # Jean Hugues Noël Robert, baron Mariani
 
+**Plus capables. Plus libres. Plus responsables.** — More capable. Freer. More responsible.
+
+My work explores how education, cooperation, democratic institutions and computer assistance can increase what people are actually able to do, while keeping their choices and responsibility in their own hands. [Discover the shared purpose / Comprendre la démarche](CONVICTIONS.md).
+
 *Independent researcher · Entrepreneur · Possibilist*
 
 *1 cours Paoli, F-20250 Corte, Corsica, France*

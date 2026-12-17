@@ -6,7 +6,7 @@ creator: "Agent John — ChatGPT, synthèse éditoriale"
 generated_by: "ChatGPT — Agent John"
 affiliation: "Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica"
 date: '2026-12-11'
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-17'
 version: '0.3'
 language: fr
 license: CC BY-SA 4.0
@@ -43,6 +43,8 @@ provenance:
 **Statut : orientation éditoriale préparée par Agent John, non nouvelle déclaration personnelle.** Les citations identifiées comme telles sont reprises de sources publiques. Les rapprochements proposés ci-dessous restent des interprétations corrigibles. Le texte ne crée aucun mandat, ni aucune obligation d'adhérer aux convictions de l'auteur.
 
 ## Pourquoi ces travaux ?
+
+**Plus capables. Plus libres. Plus responsables.** — devise retenue par le Principal le 17 décembre 2026. Le point de départ est ce que les personnes peuvent réellement faire, plutôt que la seule proclamation de leur liberté. L’éducation, la coopération, les institutions et les outils informatiques peuvent élargir ces capacités sans décider à leur place. [Source doctrinale](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md#capable-avant-la-liberté-proclamée--décision-du-17-décembre-2026).
 
 La déclaration du Principal du 9 décembre 2026 donne le point de départ :
 
