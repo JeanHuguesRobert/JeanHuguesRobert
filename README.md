@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-17'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -43,6 +43,16 @@ canonical_url: "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/R
 
 **Convictions and purposes / Convictions et finalités:** [Why this work exists — source-linked orientation](CONVICTIONS.md). A starting point for readers and AI agents, distinguishing personal declarations from Agent John's interpretations.
 
+## Professional background
+
+- **1987–1997 — Perform SA, Aix-en-Provence.** I held technical leadership roles, including CTO / VP Engineering. I designed SAGE, software for managing heterogeneous network equipment. [Historical account](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/perform_fixbugsfirst_technical_debt_negotiation_power.md)
+- **1995 — C.O.R.S.I.C.A., Corte.** I founded the association to coordinate autonomous skills over the Internet. I currently serve as its president. [Timeline](./TIMELINE.md)
+- **1998–2001 — Odisei / 8x8.** I joined as the first employee, served as CTO, then led the French subsidiary after 8x8 acquired Odisei in 1999. My work included VoIP and automatic endpoint discovery. I am a co-inventor on [US7606221B2](https://patents.google.com/patent/US7606221B2/en). [8x8 filing](https://www.sec.gov/Archives/edgar/data/1023731/000102373100000002/0001023731-00-000002-d1.html)
+- **2006 — D2Lab, Luxembourg.** I co-founded the company, which explored wiki software and distributed storage. [D2Lab history](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/d2lab_wikis_are_here_to_stay.md)
+- **Current work — Inox, Cogentia and PrivAI.** As an independent researcher and software developer, I work on distributed systems and the governance and portability of personal AI agents. [Inox](https://github.com/JeanHuguesRobert/Inox) · [Cogentia](https://github.com/JeanHuguesRobert/cogentia) · [PrivAI](https://github.com/acorsica/privai)
+
+See the [timeline](./TIMELINE.md) for the longer history and [What I have built](#what-i-have-built) for selected projects.
+
 ## Who I am
 
 I was born on December 25, 1965, at noon precisely, in Nîmes — a Roman city built to celebrate the light, on the day the Romans celebrated Sol Invictus, the invincible sun, at the exact hour of its daily zenith. My feast day is June 24, the summer solstice: Saint John the Baptist, the one who announces what is coming, then steps aside.
@@ -57,7 +67,7 @@ The Mariani name, Minesteggio, family memory and available time are not claims t
 
 My personal declaration [Ma part d'Histoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md#ma-part-dhistoire) (14 December 2026, in French) connects this inheritance with my responsibility to participate in shaping our shared future, without claiming a privilege over others.
 
-I am not an academic. I hold no institutional affiliation and consider this an advantage. My method is what I call **Possibilism**: the joyful exploration of what is potentially possible, valuing the discovery itself regardless of outcome. I follow the counsel of Georges Brassens, who said of dying for ideas: *"Yes — but slowly."*
+I am not an academic and hold no university affiliation. I consider that independence an advantage. My method is what I call **Possibilism**: the joyful exploration of what is potentially possible, valuing the discovery itself regardless of outcome. I follow the counsel of Georges Brassens, who said of dying for ideas: *"Yes — but slowly."*
 
 ---
 
