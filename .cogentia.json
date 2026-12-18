@@ -1,4 +1,5 @@
 {
+  "index_exploration": "public-local",
   "repos": [
     {
       "name": "cogentia",
