@@ -223,6 +223,18 @@ Design in the open.
 
 ---
 
+## Existential and practical unity — 18 December 2026
+
+Possibilism connects five dimensions: the joy of discovering knowledge; experimental learning through correction; possible cumulative historical progress; solidarity expressed through expanding others' effective capacities; and situated demonstration, documentation and transmission.
+
+Its image of history is an ascending spiral, not an inevitable ascent: the same problem may recur while retained learning changes what can be done. Without memory and transmission, the next cycle can be stationary or regressive. Even material failure may yield knowledge and joy. One may act on sufficient, freely chosen reasons without knowing an ultimate cosmic purpose. The Principal's solidarity with humanity rests on belonging to it, not on asserting its metaphysical superiority.
+
+Exemplariness means showing a possibility through an effective realization, then making its conditions and methods intelligible and reproducible. The Musée Mariani des Possibles situates this practice in a tangible place. The work may remain unfinished without postponing the joy of discovery until its completion. The maxim « La limite c'est l'imagination » challenges premature closure of the perceived possible, not the existence of real constraints.
+
+See the [source clarification on joy and the ascending spiral](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/joie_jeu_capacite.md#12-sisyphe-et-la-spirale-ascendante--clarification-du-18-décembre-2026), the [Intent Kernel](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md), and the [Friends of Possibilism reading guide](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/amis_du_possibilisme.md) for independent philosophical convergences and opportunities for shared inquiry.
+
+---
+
 ## Extended Documentation
 
 The possibilism framework is developed in depth across the corpus:
