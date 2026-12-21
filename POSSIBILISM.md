@@ -249,10 +249,14 @@ This document provides the condensed doctrinal statement. The linked documents d
 ### Backlinks
 
 *These documents link to this file:*
+- [Les Amis du Possibilisme — bibliographie raisonnée des convergences](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/amis_du_possibilisme.md)
+- [Noyau d’intention opératoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/INTENT_KERNEL.md)
 - [Agent Brief — Representing Jean Hugues Noël Robert](research/agent_brief.md)
+- [Convictions et finalités — comprendre la démarche](CONVICTIONS.md)
 - [Jean Hugues Noël Robert, baron Mariani](README.md)
 - [Operational Formulas — Representation Primitives](research/operational_formulas.md)
 - [Project Ecosystem](PROJECTS.md)
 - [Research Index — Jean Hugues Noël Robert (Profile / Entry Point)](research/index.md)
+- [Research Index - PrivAI](https://github.com/acorsica/privai/blob/main/research/index.md)
 - [L'Éveil d'Agent John : Naissance d'une IA Souveraine au Cœur de la Corse](https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/2026-08-09-naissance-agent-john.md)
 <!-- END_AUTO: backlinks -->
