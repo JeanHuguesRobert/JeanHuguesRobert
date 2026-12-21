@@ -1,0 +1,22 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-21",
+  "subject": {
+    "name": "Marc Savelli",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "facebook",
+      "provider_subject_id": "100073826108768",
+      "profile_url": "https://www.facebook.com/profile.php?id=100073826108768"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0tkmUCxkNDZ3tfXQ5Ccncu1hu1RNPQXur5JkEPWmcYXEHRqFZTQzZbazNhbKaBs76l&id=100073826108768",
+    "locator": "Displayed author name and matching Facebook profile link",
+    "status": "observed"
+  },
+  "scope": "Documentary identity only; no account, agency, claim or inferred attributes."
+}
