@@ -1,0 +1,51 @@
+id: "2026-12-21-facebook-comment-2124246458259970"
+type: "interaction_packet"
+created: "2026-12-21"
+last_updated: "2026-12-21"
+date: "2026-12-21"
+primary_channel: "facebook"
+channel: "facebook"
+direction: "outbound"
+subject: "Contribution à une publication de Marc Savelli sur l'intelligence artificielle"
+counterparty_label: "Marc Savelli"
+principal: "Jean Hugues Noël Robert"
+status: "sent"
+disclosure: "D4"
+visibility: "public"
+source_register: "public"
+current_status:
+  label: "Commentaire publié par le Principal ; conservation publique expressément autorisée"
+  evidence_boundary: "Texte et permalien vérifiés. Audience publique de la publication parente attestée ; visibilité du commentaire pour un lecteur indépendant non établie."
+subject_ref: "subject:facebook:100073826108768"
+representation_ref: "twin:jhn:documentary:facebook:100073826108768"
+interaction:
+  role: "comment_author"
+  counterparty_role: "parent_publication_author"
+  parent_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0tkmUCxkNDZ3tfXQ5Ccncu1hu1RNPQXur5JkEPWmcYXEHRqFZTQzZbazNhbKaBs76l&id=100073826108768"
+  contribution_url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0tkmUCxkNDZ3tfXQ5Ccncu1hu1RNPQXur5JkEPWmcYXEHRqFZTQzZbazNhbKaBs76l&id=100073826108768&comment_id=2124246458259970"
+  appearance_ref: "facebook:comment:2124246458259970"
+  observed_at: "2026-12-21T19:51:03.527Z"
+  observation_status: "verified"
+  publication_actor: "principal:jhn"
+  parent_audience: "public"
+  parent_audience_evidence: "Partagé avec : Public"
+  parent_audience_observed_at: "2026-12-21T19:55:45.227Z"
+  comment_visibility: "unknown_to_independent_viewer"
+public_text_projection:
+  kind: "principal_authorized_copy_of_observed_own_comment"
+  source_appearance_ref: "facebook:comment:2124246458259970"
+  source_integrity_sha256: "sha256:f3d38136ff22d332a1bd87d49c8b874fa027667fccd721375c262abfd64c4d55"
+  text_snapshot_sha256: "sha256:5118ba91e879e3356263ab88ca01e77ba4298b1314481628a3e350ed3b35e8f7"
+  archive_visibility: "public"
+  authorization: "Décision explicite du Principal le 21 décembre 2026 : remettre en public."
+  text_snapshot: |-
+    « Faut-il en rire ou en pleurer ? » Les deux, sans doute. Mais surtout, il faut en penser quelque chose !
+    Une intelligence artificielle peut-elle engendrer une autre intelligence artificielle ? Techniquement, elle peut déjà contribuer à sa conception. Mais cela ne suffit pas à en faire un être vivant, ni à lui conférer une volonté propre.
+    La question qui me préoccupe davantage est celle de notre propre autonomie : allons-nous utiliser ces intelligences artificielles pour augmenter nos capacités individuelles et collectives, ou laisser quelques organisations augmenter leur pouvoir sur nous grâce à elles ?
+    Ce n'est pas tant l'intelligence des machines qui m'inquiète que l'usage que les humains feront de cette intelligence. C'est précisément pour cela que je travaille sur la notion d'Agent Artificiel Personnel, au service de l'autonomie de chacun.
+    L'avenir n'est pas écrit. Il nous appartient encore de contribuer à l'écrire.
+    https://privai.acorsica.org/
+    #Capable #Suvranu
+related:
+  - "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/8548629c2cc24b6b1477337169ddb6a488309995/twin/directory/observations/facebook-100073826108768.json"
+  - "https://github.com/JeanHuguesRobert/inseme/issues/204"
