@@ -96,6 +96,7 @@ ni `mail_trace.md` comme traces documentaires.
 
 | ID | Date | Sujet | Interlocuteur | Statut | Divulgation | Paquet | Copie lisible | Copie brute |
 |---|---:|---|---|---|---|---|---|---|
+| 2026-12-21-001 | 2026-12-21 | SOLENT — recherche de style.h | SOLENT — Yoann Lamy / archives PHILOG | Envoi vérifié le 21/12 à 22:20:27 CET ; réponse attendue ; revue le 07/01/2027 | D3 | [YAML](./packets/2026/2026-12-21-solent-style-h.yaml) | [Lisible](./readable/2026/2026-12-21-solent-style-h.md) | — |
 | 2026-11-22-002 | 2026-11-22 | Minesteggio — AUE / ORELI, demande de règles de rénovation | AUE Corse | Envoi vérifié le 22/11 à 12:43:18 CET ; communication des conditions et pièces demandée ; réponse non vérifiée | D3 | [YAML](./packets/2026/2026-11-22-aue-oreli-minesteggio.yaml) | — | — |
 | 2026-11-22-001 | 2026-11-22 | Minesteggio — inscription MH publiée, suivi DRAC | DRAC Corse — CRMH | Envoi du 22/11 à 11:04:25 CET vérifié ; volet privé du courriel mixte exclu de cette projection | D3 | [YAML](./packets/2026/2026-11-22-minesteggio-drac-public.yaml) | — | — |
 | 2026-11-16-001 | 2026-11-16 | Inria–Hivenet — demande documentaire Alvearium et CUPSELI | Inria — PRADA (Mme Amandine Deniau) | Envoi vérifié le 16/11 à 17:24:56 CET ; réponse documentaire attendue, réception non établie | D3 | [YAML](./packets/2026/2026-11-16-inria-hivenet-demande-documentaire.yaml) | [Lisible](./readable/2026/2026-11-16-inria-hivenet-demande-documentaire.md) | — |
