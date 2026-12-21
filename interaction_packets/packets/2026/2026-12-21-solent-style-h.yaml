@@ -1,0 +1,50 @@
+id: "2026-12-21-001"
+date: "2026-12-21"
+time: "22:20:27"
+timezone: "Europe/Paris"
+channel: "email"
+direction: "outbound"
+subject: "À transmettre à M. Yoann Lamy — Archives PHILOG / Perform / Sage : style.h"
+correspondent: "SOLENT — à l’attention de Yoann Lamy ou du responsable des archives PHILOG"
+principal: "Jean Hugues Noël Robert"
+mandate: "Reconstitution documentaire du Corpus du Jumeau Numérique — recherche de travaux intellectuels personnels"
+disclosure: "D3"
+visibility: "public"
+source_register: "public"
+status: "sent — awaiting response"
+current_status:
+  label: "Recherche de style.h demandée à SOLENT"
+  evidence_boundary: "Envoi vérifié dans Gmail SENT ; remise, transmission interne, réponse et conservation des archives non établies."
+public_summary: >-
+  Demande de recherche du document méthodologique style.h, rédigé par JHR
+  chez Perform SA sur le système de supervision de réseaux hétérogènes Sage.
+  SOLENT est sollicitée comme successeur de PHILOG, repreneur de Sage/X en 2002.
+  La démarche vise à reconstituer le patrimoine intellectuel du Jumeau
+  Numérique, sans demande d'accès à l'intégralité des sources.
+timeline:
+  - event: "sent"
+    at: "2026-12-21T22:20:27+01:00"
+    recipient: "recrutement@solent.fr"
+    cc: []
+    source: "Gmail SENT — original conservé dans la messagerie"
+    summary: "Transmission à Yoann Lamy ou au responsable des archives sollicitée ; aucune pièce jointe."
+checked_at: "2026-12-21"
+next_watch:
+  - "Réponse ou transmission interne confirmée"
+  - "Existence et disponibilité des versions historiques de style.h"
+  - "Orientation vers un autre dépositaire si nécessaire"
+related:
+  - "../../readable/2026/2026-12-21-solent-style-h.md"
+  - "https://github.com/JeanHuguesRobert/cogentia/blob/main/research/simplicite_action.md"
+  - "https://www.philog.com/_fr/N2_Philog.html"
+continuation:
+  objective: "Retrouver style.h et ses versions historiques"
+  next_actor: "correspondent"
+  status: "awaiting_response"
+  escalation_level: "E1"
+  next_review_at: "2027-01-07"
+  earliest_followup_at: "2027-01-07"
+  legal_deadline: null
+  next_action: "Contrôler la réponse et préparer une relance si nécessaire."
+  last_checked_at: "2026-12-21"
+  send_requires_approval: true
