@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-12-17'
+last_modified_at: '2026-12-21'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -42,6 +42,8 @@ My work explores how education, cooperation, democratic institutions and compute
 *jhr@baronsmariani.org*
 
 ---
+
+**Notre Corpus vivant / Living Corpus:** [Explore the public Corpus](https://corpus.fractavolta.com/) — concepts, projects, Living Books, sources and contributions. [Guide for AI agents](https://corpus.fractavolta.com/llms.txt) · [Contribuer / Contribute](https://corpus.fractavolta.com/contribuer).
 
 **Presse / Press:** [Dossier de presse permanent (FR)](PRESS.md).
 

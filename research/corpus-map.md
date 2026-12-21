@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-14'
+last_modified_at: '2026-12-21'
 title: Corpus Start Here — Carte globale du Corpus
 description: Point d'entrée court du Living Corpus Cogentia Commons pour lecteurs humains et agents IA.
 layout: default
@@ -35,6 +35,10 @@ provenance:
 # Corpus Start Here — Carte globale du Corpus
 
 Cette carte est le point d'entrée court du **Living Corpus Cogentia Commons**. Elle sert à rendre le corpus digérable par un lecteur humain, mais aussi par un agent IA qui doit reprendre le travail sans réinventer la structure.
+
+## Consulter le Corpus public
+
+Le [portail du Living Corpus](https://corpus.fractavolta.com/) offre une navigation directe par concepts, projets, Livres Vivants et sources, sans compte GitHub ni clonage. Les agents disposent du [guide LLM](https://corpus.fractavolta.com/llms.txt), de la [projection textuelle globale](https://corpus.fractavolta.com/llms-full.txt) et des représentations Markdown et JSON. Pour participer : [Contribuer au Corpus](https://corpus.fractavolta.com/contribuer).
 
 ## Qu'appelons-nous « Notre Corpus » ?
 

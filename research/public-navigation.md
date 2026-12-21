@@ -1,5 +1,6 @@
 ---
 title: Public Corpus Navigation
+last_modified_at: 2026-12-21
 description: Compact public navigation map for the corpus, derived from registry metadata.
 layout: default
 nav_order: 2
@@ -37,6 +38,14 @@ This page is the short public map for the corpus.
 It is derived from the registry metadata in [`.cogentia.json`](../.cogentia.json) and keeps the first question simple:
 
 what should a human, an agent, or a site visitor open first?
+
+## Public Corpus portal
+
+- [Living Corpus](https://corpus.fractavolta.com/) — common entry for humans and AI agents, with direct access to public sources, concepts, search and Living Books.
+- [LLM navigation](https://corpus.fractavolta.com/llms.txt) and [full text projection](https://corpus.fractavolta.com/llms-full.txt) — no GitHub request needed for locally admitted documents.
+- [Contribute](https://corpus.fractavolta.com/contribuer) — corrections, sources, objections and cooperation through existing public channels.
+
+The portal serves published Git objects dynamically and preserves canonical source provenance. The Views Store below remains the distinct operational export surface.
 
 ## Live surface (generated views)
 
