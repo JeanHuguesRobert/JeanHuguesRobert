@@ -288,6 +288,7 @@ Les corrections doivent rester visibles lorsqu’elles sont importantes.
 - [Interaction lisible — Demande de reproduction Rossi 1900 à la BnF](readable/2026/2026-10-14-rossi-bnf-reproduction.md)
 - [Interaction lisible — Session MareNostrum / Université de Corse](readable/2026/2026-05-04-session_marenostrum.md)
 - [Research Index — Jean Hugues Noël Robert (Profile / Entry Point)](../research/index.md)
+- [SOLENT — recherche du document historique style.h (Perform / Sage)](readable/2026/2026-12-21-solent-style-h.md)
 <!-- END_AUTO: backlinks -->
 ## Actualité vérifiée du 14 octobre 2026 — Commission des lois du Sénat
 

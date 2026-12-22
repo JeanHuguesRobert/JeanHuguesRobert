@@ -410,7 +410,6 @@ This is a living brief. Update it when objectives, dates, positions or constrain
 
 *These documents link to this file:*
 - [What is John — Agent John / Agent JHN identity card](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/agent_john_identity.md)
-- [Continuation — packetisation, Inox Micro, nœuds vocaux et capacité assurée](https://github.com/JeanHuguesRobert/FractaVolta/issues/15)
 - [Agent JHN sur Instagram : mandat de préparation, limites et test minimal](etude_agent_jhn_instagram.md)
 - [Convictions et finalités — comprendre la démarche](../CONVICTIONS.md)
 - [Corpus Start Here — Carte globale du Corpus](corpus-map.md)
