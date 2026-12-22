@@ -3,9 +3,9 @@ title: Corpus Status — JeanHuguesRobert
 description: Current state of the JeanHuguesRobert knowledge corpus — what is proved, what is open, what remains possible
 layout: default
 nav_order: 2
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 canonical_url: https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/corpus-status.md
-last_stamped_at: 2026-12-21
+last_stamped_at: 2026-12-22
 license: CC BY-SA 4.0
 affiliation: Institut Mariani / C.O.R.S.I.C.A., 1 cours Paoli, F-20250 Corte, Corsica
 language: en
@@ -87,16 +87,16 @@ graph LR
   r_github[".github"]
   r_acorsica_org["acorsica.org"]
   r_structenv["StructEnv"]
-  r_cogentia -->|195| r_barons_mariani
+  r_cogentia -->|203| r_barons_mariani
   r_barons_mariani -->|190| r_cogentia
   r_jeanhuguesrobert -->|118| r_barons_mariani
-  r_inseme -->|61| r_cogentia
+  r_inseme -->|62| r_cogentia
+  r_cogentia -->|59| r_inseme
   r_fractavolta -->|59| r_cogentia
-  r_cogentia -->|52| r_inseme
   r_barons_mariani -->|49| r_jeanhuguesrobert
-  r_jeanhuguesrobert -->|44| r_cogentia
+  r_jeanhuguesrobert -->|45| r_cogentia
   r_fractavolta -->|37| r_marenostrum
-  r_operium -->|30| r_cogentia
+  r_operium -->|31| r_cogentia
   r_barons_mariani -->|28| r_fractavolta
   r_barons_mariani -->|26| r_marenostrum
   r_barons_mariani -->|26| r_privai
@@ -117,10 +117,10 @@ graph LR
   r_kudos -->|13| r_barons_mariani
   r_cogentia -->|12| r_inox
   r_cogentia -->|12| r_jeanhuguesrobert
+  r_cogentia -->|12| r_privai
   r_inox -->|12| r_fractavolta
   r_inseme -->|12| r_fractavolta
   r_marenostrum -->|12| r_fractavolta
-  r_cogentia -->|11| r_privai
   r_inox -->|11| r_barons_mariani
   r_inox -->|10| r_inseme
   r_ubikia -->|10| r_barons_mariani
