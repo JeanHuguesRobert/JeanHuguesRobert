@@ -282,6 +282,7 @@ Les corrections doivent rester visibles lorsqu’elles sont importantes.
 *These documents link to this file:*
 - [Test du critère Rossignol](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/test_critere_rossignol.md)
 - [Individual and Collective Digital Twins](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/individual_and_collective_digital_twins.md)
+- [Inria–Hivenet — demande de documents sur Alvearium et CUPSELI](readable/2026/2026-11-16-inria-hivenet-demande-documentaire.md)
 - [Interaction lisible — Clinique du droit / Université de Corse](readable/2026/2026-03-11-clinique-du-droit-cooperation.md)
 - [Interaction lisible — Courrier public aux parlementaires corses (projet de loi constitutionnelle)](readable/2026/2026-05-24-courrier_parlementaires.md)
 - [Interaction lisible — Demande de reproduction Rossi 1900 à la BnF](readable/2026/2026-10-14-rossi-bnf-reproduction.md)

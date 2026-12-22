@@ -361,6 +361,7 @@ La transparence exige aussi la traçabilité des coupes.
 ### Backlinks
 
 *These documents link to this file:*
+- [Interaction Packets — public-use package](https://github.com/JeanHuguesRobert/cogentia/blob/main/interaction_packets/PACKAGE.md)
 - [Interaction lisible — Accès au dossier relatif au décès de Marie-Louise](readable/2026/2026-09-23-grasse-acces-dossier-marie-louise.md)
 - [Interaction lisible — Candidature sénatoriale Haute-Corse 2026](readable/2026/2026-09-10-candidature-senatoriale-haute-corse.md)
 - [Interaction lisible — Clinique du droit / Université de Corse](readable/2026/2026-03-11-clinique-du-droit-cooperation.md)
