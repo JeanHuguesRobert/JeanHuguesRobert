@@ -1,7 +1,7 @@
 ---
 title: "Jean Hugues Noël Robert, baron Mariani — Dossier de presse"
 date: "2026-11-29"
-last_modified_at: "2026-11-29"
+last_modified_at: "2026-12-23"
 language: fr
 license: CC BY-SA 4.0
 document_role: index
@@ -18,7 +18,7 @@ provenance:
 
 # Jean Hugues Noël Robert, baron Mariani — Dossier de presse
 
-Point d'entrée permanent pour les journalistes, chercheurs et institutions. Dernière actualisation : **29 novembre 2026**.
+Point d'entrée permanent pour les journalistes, chercheurs et institutions. Dernière actualisation : **23 décembre 2026**.
 
 ## Identité et parcours
 
@@ -27,6 +27,14 @@ Jean Hugues Noël Robert, baron Mariani, est informaticien, entrepreneur et cher
 - [Biographie et parcours professionnel](README.md)
 - [Notice historique et sources institutionnelles relatives aux Barons Mariani](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/notice_baron_mariani_medias.md)
 - [Référentiel des identités publiques](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/identity/public-identity-registry.md)
+
+## Actualité — décembre 2026
+
+**23 décembre — U Pertitellu retrouve un site public à Corte.** L’initiative citoyenne cortenaise dispose de nouveau d’un [site documentaire](https://pertitellu.baronsmariani.org/), hébergé sur Fracta2. Il donne accès à 41 documents historiques du conseil municipal au format PDF et à quatre travaux documentaires complémentaires. La remise en ligne constitue la première étape de la migration de Survey vers Inseme ; les fonctions de contribution, de délibération et de décision collective restent à restaurer.
+
+- [Site U Pertitellu](https://pertitellu.baronsmariani.org/)
+- [Dépôt historique du projet](https://github.com/JeanHuguesRobert/pertitellu)
+- [Suivi de la migration](https://github.com/JeanHuguesRobert/inseme/issues/59) et [constat de remise en ligne](https://github.com/JeanHuguesRobert/inseme/issues/59#issuecomment-8011176672)
 
 ## Actualité — novembre 2026
 

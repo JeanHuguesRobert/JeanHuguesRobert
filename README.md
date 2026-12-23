@@ -2,7 +2,7 @@
 title: Jean Hugues Noël Robert, baron Mariani
 author: unknown
 date: '2026-07-23'
-last_modified_at: '2026-12-21'
+last_modified_at: '2026-12-23'
 document_role: source
 document_kind: documentation
 visibility: public
@@ -46,6 +46,8 @@ My work explores how education, cooperation, democratic institutions and compute
 **Notre Corpus vivant / Living Corpus:** [Explore the public Corpus](https://corpus.fractavolta.com/) — concepts, projects, Living Books, sources and contributions. [Guide for AI agents](https://corpus.fractavolta.com/llms.txt) · [Contribuer / Contribute](https://corpus.fractavolta.com/contribuer).
 
 **Presse / Press:** [Dossier de presse permanent (FR)](PRESS.md).
+
+**U Pertitellu — Corte (23 December 2026):** [the public documentary site](https://pertitellu.baronsmariani.org/) is back online on Fracta2. Interactive civic functions remain under migration ([Inseme #59](https://github.com/JeanHuguesRobert/inseme/issues/59)).
 
 **Convictions and purposes / Convictions et finalités:** [Why this work exists — source-linked orientation](CONVICTIONS.md). A starting point for readers and AI agents, distinguishing personal declarations from Agent John's interpretations.
 
