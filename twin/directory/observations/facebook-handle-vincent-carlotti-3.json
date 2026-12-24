@@ -1,0 +1,23 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "subject": {
+    "name": "Vincent Carlotti",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "facebook",
+      "handle": "vincent.carlotti.3",
+      "profile_url": "https://www.facebook.com/vincent.carlotti.3"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/vincent.carlotti.3/posts/pfbid02Btacbi7g4UAAkzRVgN9dq43FneWYr9BjKHj7AsEqUVrvBvUspG34ccepLYWRmHmRl",
+    "locator": "Publication du 23 décembre 2026 à 22:39, nom affiché Vincent Carlotti, URL sous le handle vincent.carlotti.3 ; audience publique observée le 24 décembre.",
+    "status": "observed"
+  },
+  "identity_resolution": "Représentation minimale fondée sur l'attribution de la publication au compte observé. Identifiant numérique et identité civile non établis ; pas de rapprochement avec des homonymes.",
+  "scope": "Documentation publique du référent, vue de JHN, choisie par le Principal le 24 décembre 2026 dans le cadre de l'annuaire corse. Aucun compte, agent, mandat, profil de convictions ou score d'influence. Aucune copie de l'interaction dans cette observation."
+}
