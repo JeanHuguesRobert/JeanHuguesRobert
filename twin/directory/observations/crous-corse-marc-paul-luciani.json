@@ -1,0 +1,33 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "scope": "Documentation minimale de fonctions professionnelles publiquement attestées, dans le cadre de l'annuaire documentaire corse. Aucun compte, agent, mandat ni profil d'opinions.",
+  "subject": {
+    "name": "Marc-Paul Luciani",
+    "subject_kind": "living_person",
+    "documentary_anchor": {
+      "namespace": "crous-corse",
+      "id": "marc-paul-luciani"
+    }
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.crous-corse.fr/letablissement/",
+      "publisher": "Crous de Corse",
+      "locator": "Organigramme des services administratifs centraux",
+      "finding": "Marc Paul Luciani figure comme directeur général.",
+      "status": "official_public_record"
+    },
+    {
+      "url": "https://www.corsematin.com/article/universite/1650679081023314/marc-paul-luciani-tire-le-bilan-apres-dix-annees-a-la-tete-du-crous-de-corse",
+      "publisher": "Corse-Matin",
+      "published_on": "2026-12-24",
+      "locator": "Titre et introduction accessibles, article signé Morgane Quilichini",
+      "finding": "Bilan de dix années de direction du Crous de Corse ; départ en fin de mois et fonctions d'adjoint du directeur général des services chargé de l'éducation et de la formation à la Collectivité de Corse annoncés par le journal.",
+      "status": "reported_public_role"
+    }
+  ],
+  "identity_resolution": "Concordance du nom et de la fonction entre l'organigramme officiel et l'article. La prise de fonctions à la Collectivité est annoncée, non constatée."
+}

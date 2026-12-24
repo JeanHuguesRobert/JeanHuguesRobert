@@ -1,0 +1,27 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "scope": "Documentation minimale de fonctions professionnelles publiquement attestées, dans le cadre de l'annuaire documentaire corse. Aucun compte, agent, mandat ni profil d'opinions.",
+  "subject": {
+    "name": "Morgane Quilichini",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "corsematin",
+      "id": "393",
+      "profile_url": "https://www.corsematin.com/auteurs/393-morgane-quilichini"
+    }
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.corsematin.com/article/universite/1650679081023314/marc-paul-luciani-tire-le-bilan-apres-dix-annees-a-la-tete-du-crous-de-corse",
+      "publisher": "Corse-Matin",
+      "published_on": "2026-12-24",
+      "locator": "Signature de l'article et lien d'auteur 393, observés dans la page affichée",
+      "finding": "Morgane Quilichini signe l'entretien sur le bilan de Marc-Paul Luciani.",
+      "status": "observed_public_author_attribution"
+    }
+  ],
+  "identity_resolution": "Identité documentaire ancrée dans le lien d'auteur effectivement observé ; aucune autre fonction ni identité homonyme attribuée."
+}
