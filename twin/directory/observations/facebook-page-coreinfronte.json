@@ -1,0 +1,39 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "subject": {
+    "name": "Core in Fronte",
+    "subject_kind": "collective",
+    "documented_kind": "political_organization",
+    "external_identity": {
+      "provider": "facebook",
+      "handle": "coreinfronte",
+      "profile_url": "https://www.facebook.com/coreinfronte"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/coreinfronte/posts/pfbid0FQaxakVwXLvnnr48CaUzcERAMw3fnbwmFY6GKUGBj5Qhoz21bGrTjAawAmo9aCafl",
+    "locator": "Publication du 22 décembre 2026 à 07:17, nom affiché Core in Fronte, URL de la publication sous le handle coreinfronte",
+    "status": "observed"
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.isula.corsica/assemblea/Composition-du-groupe-Core-in-Fronte_a735.html",
+      "publisher": "Assemblée de Corse",
+      "finding": "Groupe politique de six membres, présidé par Paul-Félix Benedetti, selon la composition publiée.",
+      "status": "public_source_checked"
+    },
+    {
+      "url": "https://www.corsicainfurmazione.org/2031956/air-corsica-core-in-fronte-monte-au-front-contre-les-appetits-du-consortium/2026/",
+      "publisher": "Corsicainfurmazione",
+      "published_on": "2026-12-22",
+      "finding": "Reproduction du communiqué de Core in Fronte sur Air Corsica et la continuité territoriale ; les affirmations controversées restent attribuées à leur auteur.",
+      "status": "public_source_checked"
+    }
+  ],
+  "identity_resolution": "Le mouvement politique est le référent de cette carte ; son groupe d'élus à l'Assemblée constitue une entité institutionnelle liée et non une identité juridique automatiquement fusionnée. L'identifiant numérique du compte Facebook et la forme juridique enregistrée ne sont pas établis.",
+  "scope": "Documentation publique de l'organisation, vue de JHN. Aucune identité ni opinion personnelle attribuée aux membres. Ni compte, ni agent, ni mandat, ni dispositif de ciblage."
+}
