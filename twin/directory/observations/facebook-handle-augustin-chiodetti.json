@@ -1,0 +1,44 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "subject": {
+    "name": "Augustin Chiodetti",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "facebook",
+      "handle": "augustin.chiodetti",
+      "profile_url": "https://www.facebook.com/augustin.chiodetti"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/augustin.chiodetti/posts/pfbid0ArxEVWZzSUHtJWPsso4PtMmyeD4S5FmWW3Ptz5uHHEtJLYedTiqXoXN75ELesPMzl",
+    "locator": "Nom affiché et lien de profil observés dans la publication du 22 décembre 2026",
+    "status": "observed"
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.isula.corsica/culture/agenda/Conference-sur-l-histoire-et-l-architecture-des-tours-dites-genoises-animee-par-Romuald-Casier-architecte-du_ae987364.html",
+      "publisher": "Collectivité de Corse — agenda culturel",
+      "event_date": "2024-01-10",
+      "finding": "Augustin Chiodetti est nommé secrétaire de la commission extramunicipale du patrimoine à l'occasion de cette conférence.",
+      "status": "public_source_checked"
+    },
+    {
+      "url": "https://www.apuntabunifazinca.com/articles-blog/conf%C3%A9rence-sur-l-arch%C3%A9ologie-en-corse-par-franck-leandri-le-18-05-2022-suite.html",
+      "event_date": "2022-05-18",
+      "finding": "Le compte rendu associe Augustin Chiodetti à la commission extramunicipale du patrimoine et aux travaux d'inventaire archéologique.",
+      "status": "public_source_checked"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/lavu-santu-augustin-chiodetti",
+      "published_on": "2020-07-28",
+      "finding": "Article signé Augustin Chiodetti sur les marais de Lavu Santu et le littoral de Fautea.",
+      "status": "public_source_checked"
+    }
+  ],
+  "identity_resolution": "Le lien Facebook établit l'attribution observée. Le rapprochement des documents patrimoniaux repose sur la concordance du nom et du contexte géographique ; aucun identifiant interplateforme vérifié ni identifiant numérique Facebook n'est affirmé.",
+  "scope": "Double documentaire situé, documentation publique, vu de JHN. Ni compte, ni agent, ni mandat, ni profil politique. Aucun contact privé ou historique d'interactions conservé par cette inscription."
+}
