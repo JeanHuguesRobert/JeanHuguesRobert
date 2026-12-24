@@ -1,13 +1,28 @@
 ---
 title: Interaction lisible — Commission des Lois / Autonomie de Capacité
-description: Public trace of the 2026-05-25 to 2026-06-03 sequence: audience request, written contribution, and official mention in report n° 2865.
+description: "Public trace of the 2026-05-25 to 2026-06-03 sequence: audience request, written contribution, and official mention in report n° 2865."
 author: Jean Hugues Noël Robert, baron Mariani
 date: '2026-05-25'
-status: journal
+status: "working-paper — journal historique"
 license: CC BY 4.0
 visibility: public
 lifecycle_state: active
 language: fr
+affiliation: unknown
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/JeanHuguesRobert
+  origin_ref: adeefa9b6b7dc5c968d6f88df33070da39d84301
+  origin_date: unknown
+  derived_from:
+    - interaction_packets/raw/2026/2026-05-25-demande_audience_boudie_redacted.eml.md
+review:
+  status: unreviewed
+  reviewed_by: []
+document_role: trail
+document_kind: readable-interaction-trace
+canonical_url: https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/interaction_packets/readable/2026/2026-05-25-demande_audience_boudie.md
 ---
 
 # Interaction lisible — Commission des Lois / Autonomie de Capacité
