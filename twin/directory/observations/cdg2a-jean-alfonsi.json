@@ -1,0 +1,35 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "subject": {
+    "name": "Jean Alfonsi",
+    "subject_kind": "living_person",
+    "documentary_anchor": {"namespace": "cdg2a", "id": "jean-alfonsi"}
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.cdg2a.com/presentation-du-cdg2a/",
+      "publisher": "CDG2A",
+      "locator": "Présentation du conseil d’administration",
+      "finding": "Jean Alfonsi est présenté comme président du centre de gestion.",
+      "status": "official_public_record"
+    },
+    {
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/directeurtrice-generale-adjointe-detachement-contrat-art-l343-1-a-l343-3-reference-O02A261123001047/",
+      "publisher": "Choisir le service public",
+      "locator": "Offre O02A261123001047, destinataire des candidatures",
+      "finding": "L'offre désigne Jean Alfonsi comme président du CDG2A.",
+      "status": "official_public_record"
+    },
+    {
+      "url": "https://www.alta-frequenza.corsica/centre-de-gestion-2a-jean-alfonsi-depose-plainte-contre-x-apres-le-rapport-de-la-chambre-regionale-des-comptes",
+      "publisher": "Alta Frequenza",
+      "finding": "Le média identifie Jean Alfonsi comme président du CDG2A et maire de Serra-di-Ferro.",
+      "status": "reported_public_role"
+    }
+  ],
+  "identity_resolution": "Concordance du nom et de la fonction de président dans deux sources institutionnelles et une source de presse. Pas de rapprochement avec d'autres homonymes.",
+  "scope": "Documentation minimale de fonctions publiques attestées. Aucun compte, agent, mandat, profil de convictions ou score d'influence. Aucune imputation personnelle des constats de la CRC."
+}
