@@ -1,0 +1,59 @@
+id: "2026-12-24-facebook-comment-1490696175814414"
+type: "interaction_packet"
+created: "2026-12-24"
+last_updated: "2026-12-24"
+date: "2026-12-24"
+primary_channel: "facebook"
+channel: "facebook"
+direction: "outbound"
+subject: "Contribution à la publication d'Augustin Chiodetti sur les liaisons Corse–Sardaigne"
+counterparty_label: "Augustin Chiodetti"
+principal: "Jean Hugues Noël Robert"
+status: "sent"
+disclosure: "D4"
+visibility: "public"
+source_register: "public"
+current_status:
+  label: "Commentaire publié par le Principal et vérifié ; conservation publique acceptée"
+  evidence_boundary: "Texte et permalien vérifiés. Audience publique du parent observée ; visibilité indépendante du commentaire non établie. Aucune réponse du référent constatée."
+subject_ref: "subject:facebook-handle:augustin-chiodetti"
+representation_ref: "twin:jhn:documentary:facebook-handle:augustin-chiodetti:representation:documentation-publique"
+interaction:
+  role: "comment_author"
+  counterparty_role: "parent_publication_author"
+  parent_url: "https://www.facebook.com/augustin.chiodetti/posts/pfbid0ArxEVWZzSUHtJWPsso4PtMmyeD4S5FmWW3Ptz5uHHEtJLYedTiqXoXN75ELesPMzl"
+  contribution_url: "https://www.facebook.com/augustin.chiodetti/posts/pfbid0ArxEVWZzSUHtJWPsso4PtMmyeD4S5FmWW3Ptz5uHHEtJLYedTiqXoXN75ELesPMzl?comment_id=1490696175814414"
+  appearance_ref: "facebook:comment:1490696175814414"
+  observed_at: "2026-12-24T12:35:25.708Z"
+  observation_status: "verified"
+  publication_actor: "principal:jhn"
+  parent_audience: "public"
+  parent_audience_evidence: "Partagé avec : Public"
+  parent_audience_observed_at: "2026-12-24T12:35:25.708Z"
+  comment_visibility: "unknown_to_independent_viewer"
+public_text_projection:
+  kind: "principal_authorized_copy_of_observed_own_comment"
+  source_appearance_ref: "facebook:comment:1490696175814414"
+  source_integrity_sha256: "sha256:44b928809e1518ebab5ef267e2fbc503400be987eeee122f414033bfc678ba60"
+  text_snapshot_sha256: "sha256:5403f6678669eb626996840ebcb142164cd3098ee602704170c0c348bf21567f"
+  archive_visibility: "public"
+  authorization: 'Accord du Principal le 24 décembre 2026 (« ok » en réponse à la demande de conservation dans le registre public et de rattachement au Double).'
+  text_snapshot: |-
+    Pour préciser mon hypothèse d'une flotte de drones, distinguons la finalité du moyen.
+    Le « trait d'union » entre nos deux îles, c'est d'abord la capacité de circuler et d'échanger toute l'année. Un tunnel est l'une des solutions possibles, pas la définition du besoin.
+    Le communiqué officiel de la Région autonome de Sardaigne du 28 mai 2025 évoquait non seulement l'étude d'un tunnel, mais aussi des itinéraires maritimes complémentaires lorsque la météo rend la liaison habituelle difficile.
+    https://www.regione.sardegna.it/notizie/trasporti-assessora-barbara-manca-subito-una-soluzione-per-la-santa-teresa-bonifacio-e-una-strategia-comune-tra-sardegna-e-corsica
+    Par ailleurs, une expérience de transport de matériel médical par drone entre Oban et l'île de Mull, en Écosse, a couvert 16 km en une quinzaine de minutes, selon son opérateur.
+    https://wingcopter.com/project/story-scotland
+    Pourquoi ne pas étudier séparément le fret léger urgent, les passagers sans véhicule, les véhicules accompagnés et les marchandises lourdes ?
+    Une flotte permettrait d'ajuster progressivement les capacités aux besoins et de répartir les investissements dans le temps. Encore faut-il comparer les coûts complets, la sécurité, les contraintes météorologiques et les services effectivement rendus.
+    Commençons donc par reconstituer collectivement les performances de la desserte actuelle : combien de traversées réalisées ou annulées, combien de voyageurs et de véhicules, quels coûts pour les usagers et les collectivités ?
+    Puis comparons les solutions, sans décider a priori qu'il faudra creuser un tunnel, ni présumer que des drones pourront tout remplacer.
+    J'ai ouvert cette question dans le Livre Vivant Corsica2038 :
+    https://2038.baronsmariani.org/
+    Les données, expériences et objections documentées sont les bienvenues :
+    https://2038.baronsmariani.org/contribuer.html
+    #Capable #Suvranu
+related:
+  - "https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/38ce9034e54852f705b04b3e5125cb68ca5a5406/twin/directory/observations/facebook-handle-augustin-chiodetti.json"
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/blob/aa85d31d7dcfc9aa2ce5107ef4efde294d78e139/projects/2038/magazine/2026-12-24-corse-sardaigne-continuite.md"
