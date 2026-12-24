@@ -1,0 +1,41 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "discovery": {
+    "kind": "named_reference",
+    "url": "https://www.facebook.com/coreinfronte/posts/pfbid0FQaxakVwXLvnnr48CaUzcERAMw3fnbwmFY6GKUGBj5Qhoz21bGrTjAawAmo9aCafl",
+    "published_on": "2026-12-22",
+    "context": "Débat sur Air Corsica et la continuité territoriale ; mention par Core in Fronte, non interaction personnelle avec JHN."
+  },
+  "scope": "Documentation des fonctions publiques pertinentes pour le dossier des transports. Aucun compte, agent, mandat, profil de convictions ni score d'influence.",
+  "subject": {
+    "name": "François Padrona",
+    "subject_kind": "living_person",
+    "documentary_anchor": {
+      "namespace": "air-corsica-board",
+      "id": "francois-padrona",
+      "organization_registry_ref": "siren:349638395"
+    }
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id%3AB20200014890",
+      "publisher": "BODACC",
+      "published_on": "2020-01-21",
+      "locator": "Annonce 890, Air Corsica, RCS 349638395, administration",
+      "finding": "CM Holding (SAS), représentée par François Padrona, figure au conseil de surveillance.",
+      "status": "official_public_record"
+    },
+    {
+      "url": "https://journaldelacorse.corsica/articles/4914/air-corsica-ou-la-remise-en-cause-dun-modele-economique-a-bout-de-souffle",
+      "publisher": "Journal de la Corse",
+      "published_on": "2026-12-16",
+      "locator": "Présentation du représentant de CM Holding au conseil de surveillance",
+      "finding": "L'article présente François Padrona comme représentant de CM Holding au conseil de surveillance d'Air Corsica.",
+      "status": "reported_public_role"
+    }
+  ],
+  "identity_resolution": "Les sources identifient le même nom et la même fonction de représentation dans la même société ; la date de fin éventuelle du mandat n'est pas établie."
+}

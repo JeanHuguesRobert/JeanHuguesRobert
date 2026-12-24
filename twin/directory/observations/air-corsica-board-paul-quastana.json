@@ -1,0 +1,40 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-24",
+  "discovery": {
+    "kind": "named_reference",
+    "url": "https://www.facebook.com/coreinfronte/posts/pfbid0FQaxakVwXLvnnr48CaUzcERAMw3fnbwmFY6GKUGBj5Qhoz21bGrTjAawAmo9aCafl",
+    "published_on": "2026-12-22",
+    "context": "Débat sur Air Corsica et la continuité territoriale ; mention par Core in Fronte, non interaction personnelle avec JHN."
+  },
+  "scope": "Documentation des fonctions publiques pertinentes pour le dossier des transports. Aucun compte, agent, mandat, profil de convictions ni score d'influence.",
+  "subject": {
+    "name": "Paul Quastana",
+    "subject_kind": "living_person",
+    "documentary_anchor": {
+      "namespace": "air-corsica-board",
+      "id": "paul-quastana",
+      "organization_registry_ref": "siren:349638395"
+    }
+  },
+  "documentary_sources": [
+    {
+      "url": "https://www.bodacc.fr/telechargements/COMMERCIALES/PDF/B/2025/20250089/0/BODACC_B_PDF_Unitaire_20250089_00651.pdf",
+      "publisher": "BODACC",
+      "published_on": "2025-05-09",
+      "locator": "Annonce 651, Air Corsica, RCS 349638395, administration, p. 1",
+      "finding": "Paul Quastana figure comme membre du conseil de surveillance.",
+      "status": "official_public_record_text_checked"
+    },
+    {
+      "url": "https://www.isula.corsica/assemblea/Composition-du-groupe-Core-in-Fronte_a735.html",
+      "publisher": "Assemblée de Corse",
+      "locator": "Composition du groupe d'élus",
+      "finding": "Paul Quastana est nommé dans la composition institutionnelle du groupe.",
+      "status": "official_public_record"
+    }
+  ],
+  "identity_resolution": "Concordance du nom et du dossier institutionnel Air Corsica ; le groupe d'élus et le mouvement politique ne sont pas assimilés juridiquement."
+}
