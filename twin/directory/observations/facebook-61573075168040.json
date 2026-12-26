@@ -1,0 +1,22 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-26",
+  "subject": {
+    "name": "Gabriel Culioli",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "facebook",
+      "provider_subject_id": "61573075168040",
+      "profile_url": "https://www.facebook.com/profile.php?id=61573075168040"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0xbLcfhpMkj2mvu9rCQHAKfHWaK4z8xT8kNwwsSVqGijB6tjrXGyQsN26xoSzsitgl&id=61573075168040",
+    "locator": "Displayed author name Gabriel Culioli and matching profile link, public audience indicated by Facebook",
+    "status": "observed"
+  },
+  "scope": "Documentary identity only; no account, agency, claim or inferred attributes."
+}
