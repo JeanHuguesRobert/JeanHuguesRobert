@@ -1,0 +1,22 @@
+{
+  "schema": "subject-directory.observation/v1",
+  "visibility": "open",
+  "observer_ref": "twin:jhn",
+  "observed_on": "2026-12-27",
+  "subject": {
+    "name": "François-Xavier Ceccoli",
+    "subject_kind": "living_person",
+    "external_identity": {
+      "provider": "facebook",
+      "provider_subject_id": "100010293437024",
+      "profile_url": "https://www.facebook.com/profile.php?id=100010293437024"
+    }
+  },
+  "evidence": {
+    "kind": "public_author_attribution",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid03wpsC3zBtw5sfyxVgQcSdhaCtF4o5rdA1WWxP5crwaeJ8njc2FUrb5DGYTf5KceTl&id=100010293437024",
+    "locator": "Publication du 21 décembre 2026 attribuée à François Xavier Ceccoli ; identifiant du profil dans le permalien observé.",
+    "status": "observed"
+  },
+  "scope": "Double documentaire situé, vu de JHN. Identité documentaire fondée sur une attribution publique ; ni compte, ni agent, ni mandat, ni profil politique."
+}
