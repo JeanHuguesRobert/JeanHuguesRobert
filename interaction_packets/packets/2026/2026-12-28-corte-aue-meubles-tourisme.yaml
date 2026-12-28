@@ -1,0 +1,73 @@
+id: "2026-12-28-001"
+date: "2026-12-28"
+time: "05:45:44"
+timezone: "Europe/Paris"
+channel: "email"
+direction: "outbound"
+subject: "Communication du rapport de l’AUE sur les meublés de tourisme à Corte"
+correspondent: "Mairie de Corte — direction générale des services"
+principal: "Jean Hugues Noël Robert"
+mandate: "Institut Mariani — recherche documentaire"
+disclosure: "D4"
+visibility: "public"
+source_register: "public"
+status: "sent — documentary response pending"
+current_status:
+  label: "Demande envoyée le 28 décembre 2026 ; réponse documentaire attendue"
+  evidence_boundary: "Envoi vérifié dans Gmail SENT ; réception effective non établie."
+purpose: "Documenter le marché des meublés de tourisme et ses rapports avec l'installation durable des habitants de Corte."
+request_documents:
+  - "Rapport intégral de l'AUE présenté au conseil municipal du 30 novembre 2026"
+  - "Annexes statistiques éventuelles"
+  - "Support de présentation aux élus"
+legal_basis:
+  - "CRPA L.311-1 et suivants"
+  - "CRPA L.311-9"
+timeline:
+  - event: "sent"
+    at: "2026-12-28T05:45:44+01:00"
+    channel: "email"
+    recipient: "secretaire.dgs@ville-corte.fr"
+    cc: ["institutmariani@gmail.com"]
+    source: "Gmail SENT — corps intégral relu le 28 décembre 2026"
+checked_at: "2026-12-28"
+observation_scope: "Gmail : recherche ciblée sur l'objet du courriel depuis le 27 décembre 2026"
+reply_detected: false
+reply_status_note: "Seul le message envoyé a été retrouvé lors du contrôle initial."
+message_identifiers: "Conservés dans Gmail ; non nécessaires à la projection publique"
+public_summary: >-
+  Demande de communication électronique du rapport intégral de l'AUE sur les
+  meublés de tourisme à Corte, de ses annexes statistiques et du support présenté
+  au conseil municipal le 30 novembre 2026. La démarche, liée au Livre Vivant Corti,
+  relève du droit d'accès aux documents administratifs. Copie institutionnelle
+  présente ; liens directs ou transmission à l'AUE acceptés.
+public_text_projection:
+  kind: "principal_authorized_complete_email_body"
+  authorization: "Principal, 28 décembre 2026 : « C'est envoyé ; ajoute cela à mon Registre des Interactions, c'est 100% public »."
+  text_snapshot_sha256: "sha256:6917572d195c54b9be15c697d6e9bc234868292c8ff9afdc67668590c84ef062"
+  archive_visibility: "public"
+  readable: "../../readable/2026/2026-12-28-corte-aue-meubles-tourisme.md"
+readable: "../../readable/2026/2026-12-28-corte-aue-meubles-tourisme.md"
+register: "../../mail_trace.md"
+related:
+  - "https://corti.acorsica.org/"
+  - "https://github.com/JeanHuguesRobert/barons-Mariani/issues/165"
+  - "https://aue.corsica/actualites/meubles-de-tourisme-a-corte-letat-des-lieux/"
+next_watch:
+  - "Accusé de réception, communication ou liens directs"
+  - "Rapport intégral, annexes et support de présentation"
+  - "Éventuelle transmission à l'AUE"
+continuation:
+  objective: "Obtenir les documents sollicités et les exploiter dans Corti."
+  next_actor: "correspondent"
+  status: "awaiting_response"
+  escalation_level: "E1"
+  next_review_at: "2027-01-28"
+  legal_deadline: null
+  legal_clock:
+    basis: "CRPA R311-12, R311-13 et R343-1"
+    trigger: "Réception de la demande à établir ; éventuel refus exprès"
+    conditional_milestone: "Point de contrôle un mois après l'envoi, sans présumer la date de réception."
+  next_action: "Vérifier la réponse lors de la consolidation périodique ; à défaut, réexaminer les suites à la revue du 28 janvier."
+  last_checked_at: "2026-12-28"
+  send_requires_approval: true
