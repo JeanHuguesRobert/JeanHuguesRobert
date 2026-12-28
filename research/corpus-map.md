@@ -1,5 +1,5 @@
 ---
-last_modified_at: '2026-12-21'
+last_modified_at: '2026-12-28'
 title: Corpus Start Here — Carte globale du Corpus
 description: Point d'entrée court du Living Corpus Cogentia Commons pour lecteurs humains et agents IA.
 layout: default
@@ -39,6 +39,8 @@ Cette carte est le point d'entrée court du **Living Corpus Cogentia Commons**. 
 ## Consulter le Corpus public
 
 Le [portail du Living Corpus](https://corpus.fractavolta.com/) offre une navigation directe par concepts, projets, Livres Vivants et sources, sans compte GitHub ni clonage. Les agents disposent du [guide LLM](https://corpus.fractavolta.com/llms.txt), de la [projection textuelle globale](https://corpus.fractavolta.com/llms-full.txt) et des représentations Markdown et JSON. Pour participer : [Contribuer au Corpus](https://corpus.fractavolta.com/contribuer).
+
+Les [Carnets du baron Mariani — chemins de lecture](https://corpus.fractavolta.com/ubikia/research/trails/carnets.md) relient les articles datés du blog aux concepts, recherches et Livres Vivants. Pour les agents : [guide Markdown](https://corpus.fractavolta.com/ubikia/research/trails/carnets.md?format=markdown) et [relations observées, JSON brut](https://corpus.fractavolta.com/ubikia/publications/ledger/substack-navigation.json?format=raw). Les snapshots et leur provenance sont conservés par Ubikia.
 
 ## Qu'appelons-nous « Notre Corpus » ?
 
