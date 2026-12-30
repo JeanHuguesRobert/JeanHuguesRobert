@@ -112,6 +112,10 @@ A published episode should include:
 - provenance metadata retained by Ubikia;
 - corrections or replacement history when applicable.
 
+## Social publication — personal editorial markers
+
+For the Principal's social publications, shares and relevant comments, apply the personal hashtags in `publicationPolicy.socialHashtags` of [profile.json](profile.json), preserving their spelling and case. Combine them with subject-specific hashtags without case-insensitive duplicates. These are editorial defaults, not platform tags or an authorization to publish. The Principal may explicitly override them for a particular contribution.
+
 ## Public and private configuration
 
 These instructions are public by design.

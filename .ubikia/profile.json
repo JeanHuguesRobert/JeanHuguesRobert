@@ -31,6 +31,7 @@
     "automaticPublicPublicationAllowed": false,
     "firstUploadVisibility": "private",
     "sourceLinkRequired": true,
+    "socialHashtags": ["#Capable", "#Suvranu"],
     "syntheticVoiceDisclosureRequired": true
   },
   "secretReferences": {
