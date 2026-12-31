@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-31'
 title: C.O.R.S.I.C.A., Institut Mariani et corpus personnel
 author: Jean Hugues Noël Robert, baron Mariani
 affiliation: Institut Mariani / C.O.R.S.I.C.A.
@@ -93,6 +94,18 @@ Il documente ou préfigure notamment :
 - le futur fonds de dotation Barons Mariani ;
 - le Musée Mariani des Possibles ;
 - Inox et les futurs nœuds Fractanet.
+
+## Communs logiciels et infrastructure numérique mutualisée
+
+Clarification du Principal, 31 décembre 2026.
+
+C.O.R.S.I.C.A., à travers son Institut Mariani, soutient le développement de logiciels open source, notamment Cogentia, Inseme, Inox et les composants de Fractanet. L'association gère une infrastructure numérique mutualisée qui met en œuvre ces logiciels dans le cadre des activités de recherche et développement de l'Institut. Fracta2 en constitue actuellement le serveur principal ; le Calcul Distribué demeure l'orientation architecturale.
+
+La recherche et la mise en œuvre se nourrissent mutuellement : les logiciels constituent des communs réutilisables selon leurs licences respectives ; leur usage effectif permet de découvrir les besoins, d'éprouver les capacités et d'améliorer les logiciels au bénéfice des communs. L'accès au code ne dépend pas de l'hébergement par l'association.
+
+Jean Hugues Noël Robert, président de C.O.R.S.I.C.A., assume la responsabilité éditoriale des services dont il est personnellement l'éditeur. La gestion technique mutualisée ne confond pas cette responsabilité avec celle des autres éditeurs ou des fournisseurs d'infrastructure. L'Institut Mariani agit dans le cadre de l'association et n'est pas une personne morale distincte. L'hospitalité numérique doit préserver la possibilité pour chaque initiative de disposer ultérieurement de son propre foyer numérique et de poursuivre la coopération.
+
+Distinguer le soutien au développement des logiciels génériques, l'accès aux communs, l'hébergement effectif d'une instance et les éventuels concours matériels ou financiers à une initiative particulière. Les conditions d'accueil et les responsabilités doivent être établies pour les usages effectifs, notamment pour les instances politiques ou les futures activités commerciales, conformément au principe de séparation institutionnelle. La disponibilité du code open source ne suffit pas à qualifier juridiquement une prestation d'hébergement. Voir le [jalon d'audit Inseme V2](https://github.com/JeanHuguesRobert/inseme/blob/main/apps/platform/docs/LEPP_SURVEY_TO_INSEME_PARITY.md).
 
 ## Corpus personnel de Jean Hugues Noël Robert
 
