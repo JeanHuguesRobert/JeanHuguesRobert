@@ -504,8 +504,19 @@ My contact details are deliberately public to facilitate encounters, knowledge s
 
 Ces coordonnées constituent le point de référence public ; leur disponibilité effective et les modalités de contact agentique sont suivies dans le [chantier Joignabilité](https://github.com/JeanHuguesRobert/JeanHuguesRobert/issues/6).
 
+### Accès public pour les Agents / Public agent access
+
+- [Agent John — interface Web](https://jhn.baronsmariani.org/): public landing page; some functions require authentication.
+- [Corpus public](https://corpus.fractavolta.com/) · [Guide LLM](https://corpus.fractavolta.com/llms.txt): source-linked documentary access.
+- [Cogentia MCP](https://cogentia.fractavolta.com/mcp): public documentary tools, discoverable without credentials (MCP client required).
+- [JHN public model catalogue](https://cogentia.fractavolta.com/guide/v1/models): OpenAI-compatible API discovery; the `jhn-public` model is a public-corpus face. Conversational availability is tracked in the contact work item above.
+- [Coopérer / Contribute](https://corpus.fractavolta.com/contribuer): propose a source, correction or collaboration.
+
+These public consultation routes are distinct from the private cockpit and from authority to act on my behalf. Les demandes de coopération sont les bienvenues ; elles ne constituent pas un mandat d'exécution.
+
 **GitHub:** [github.com/JeanHuguesRobert](https://github.com/JeanHuguesRobert) · [github.com/virteal](https://github.com/virteal)
 **Substack:** [jeanhugues.substack.com](https://jeanhugues.substack.com)
+**About.me:** [about.me/jhr](https://about.me/jhr)
 **MareNostrum:** [github.com/JeanHuguesRobert/marenostrum](https://github.com/JeanHuguesRobert/marenostrum)
 **Research:** [github.com/JeanHuguesRobert/barons-Mariani](https://github.com/JeanHuguesRobert/barons-Mariani)
 
