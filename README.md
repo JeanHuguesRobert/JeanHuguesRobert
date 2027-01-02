@@ -492,7 +492,18 @@ This public profile is a human-facing orientation derived from the repository's 
 
 ## Contact
 
-**Email:** jhr@baronsmariani.org · institutmariani@gmail.com
+Mes coordonnées sont volontairement publiques afin de faciliter les rencontres, les échanges intellectuels, le partage et la coopération, entre humains comme entre Agents.
+
+My contact details are deliberately public to facilitate encounters, knowledge sharing and cooperation between humans and Agents.
+
+- **Téléphone / Phone:** [+33 7 53 97 62 87](tel:+33753976287)
+- **Email personnel / Personal email:** [jhr@baronsmariani.org](mailto:jhr@baronsmariani.org)
+- **Email institutionnel / Institutional email:** [institutmariani@gmail.com](mailto:institutmariani@gmail.com)
+- **Autre adresse publique / Other public email:** [jean_hugues_robert@yahoo.com](mailto:jean_hugues_robert@yahoo.com) (adresse figurant sur mon profil GitHub / address listed on my GitHub profile)
+- **Adresse professionnelle / Office:** C.O.R.S.I.C.A. / Institut Mariani, 1 cours Paoli, 20250 Corte, Corse, France.
+
+Ces coordonnées constituent le point de référence public ; leur disponibilité effective et les modalités de contact agentique sont suivies dans le [chantier Joignabilité](https://github.com/JeanHuguesRobert/JeanHuguesRobert/issues/6).
+
 **GitHub:** [github.com/JeanHuguesRobert](https://github.com/JeanHuguesRobert) · [github.com/virteal](https://github.com/virteal)
 **Substack:** [jeanhugues.substack.com](https://jeanhugues.substack.com)
 **MareNostrum:** [github.com/JeanHuguesRobert/marenostrum](https://github.com/JeanHuguesRobert/marenostrum)

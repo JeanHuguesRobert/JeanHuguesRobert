@@ -67,8 +67,7 @@ Le Baron Mariani prépare sa candidature à l'élection présidentielle de 2027.
 ## Contact presse
 
 **Jean Hugues Noël Robert, baron Mariani**  
-jhr@baronsmariani.org  
-1 cours Paoli, 20250 Corte, Corse, France.
+[Coordonnées publiques actualisées : téléphone, emails et adresse professionnelle](README.md#contact).
 
 ## Actualisation et vérification
 
